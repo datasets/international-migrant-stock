@@ -1,0 +1,2289 @@
+location_code,location,loc_type,is_aggregate,year,migrants,migrants_male,migrants_female
+900,World,World,true,1990,153916063,77772082,76143981
+900,World,World,true,1995,163176002,82543298,80632704
+900,World,World,true,2000,174566152,88290942,86275210
+900,World,World,true,2005,192788721,98450665,94338056
+900,World,World,true,2010,221020392,113256786,107763606
+900,World,World,true,2015,250042020,130187624,119854396
+900,World,World,true,2020,275284032,143223497,132060535
+900,World,World,true,2024,304021813,158009795,146012018
+1834,Sub-Saharan Africa,SDG region,true,1990,14124662,7458958,6665704
+1834,Sub-Saharan Africa,SDG region,true,1995,15183742,8020179,7163563
+1834,Sub-Saharan Africa,SDG region,true,2000,14584913,7737985,6846928
+1834,Sub-Saharan Africa,SDG region,true,2005,16004417,8678854,7325563
+1834,Sub-Saharan Africa,SDG region,true,2010,18243295,9739644,8503651
+1834,Sub-Saharan Africa,SDG region,true,2015,22763602,12066851,10696751
+1834,Sub-Saharan Africa,SDG region,true,2020,27134957,14375255,12759702
+1834,Sub-Saharan Africa,SDG region,true,2024,30661610,16046945,14614665
+1833,Northern Africa and Western Asia,SDG region,true,1990,14986109,8337422,6648687
+1833,Northern Africa and Western Asia,SDG region,true,1995,17216219,9668614,7547605
+1833,Northern Africa and Western Asia,SDG region,true,2000,18728264,10647817,8080447
+1833,Northern Africa and Western Asia,SDG region,true,2005,21198002,12168680,9029322
+1833,Northern Africa and Western Asia,SDG region,true,2010,25429492,14628780,10800712
+1833,Northern Africa and Western Asia,SDG region,true,2015,32508087,18783440,13724647
+1833,Northern Africa and Western Asia,SDG region,true,2020,37196853,21212741,15984112
+1833,Northern Africa and Western Asia,SDG region,true,2024,40529326,22913639,17615687
+1831,Central and Southern Asia,SDG region,true,1990,30342957,16862386,13480571
+1831,Central and Southern Asia,SDG region,true,1995,27930630,15721261,12209369
+1831,Central and Southern Asia,SDG region,true,2000,30008559,17029411,12979148
+1831,Central and Southern Asia,SDG region,true,2005,32445580,18867466,13578114
+1831,Central and Southern Asia,SDG region,true,2010,39400759,23546473,15854286
+1831,Central and Southern Asia,SDG region,true,2015,46011893,28740559,17271334
+1831,Central and Southern Asia,SDG region,true,2020,48594959,30263324,18331635
+1831,Central and Southern Asia,SDG region,true,2024,53948417,33260124,20688293
+1832,Eastern and South-Eastern Asia,SDG region,true,1990,14465509,7069837,7395672
+1832,Eastern and South-Eastern Asia,SDG region,true,1995,17262816,8373109,8889707
+1832,Eastern and South-Eastern Asia,SDG region,true,2000,20822011,9761566,11060445
+1832,Eastern and South-Eastern Asia,SDG region,true,2005,24315849,11238493,13077356
+1832,Eastern and South-Eastern Asia,SDG region,true,2010,30053666,13840573,16213093
+1832,Eastern and South-Eastern Asia,SDG region,true,2015,34562856,15768936,18793920
+1832,Eastern and South-Eastern Asia,SDG region,true,2020,38223520,17926170,20297350
+1832,Eastern and South-Eastern Asia,SDG region,true,2024,41409235,19677034,21732201
+1830,Latin America and the Caribbean,SDG region,true,1990,14438417,7327380,7111037
+1830,Latin America and the Caribbean,SDG region,true,1995,18875340,9434123,9441217
+1830,Latin America and the Caribbean,SDG region,true,2000,23244130,11736372,11507758
+1830,Latin America and the Caribbean,SDG region,true,2005,28524869,14524796,14000073
+1830,Latin America and the Caribbean,SDG region,true,2010,32980368,16364214,16616154
+1830,Latin America and the Caribbean,SDG region,true,2015,34988655,17160062,17828593
+1830,Latin America and the Caribbean,SDG region,true,2020,42128506,20582373,21546133
+1830,Latin America and the Caribbean,SDG region,true,2024,48269815,23503504,24766311
+1835,Oceania (excluding Australia and New Zealand),SDG region,true,1990,239718,115837,123881
+1835,Oceania (excluding Australia and New Zealand),SDG region,true,1995,267447,128932,138515
+1835,Oceania (excluding Australia and New Zealand),SDG region,true,2000,305460,147612,157848
+1835,Oceania (excluding Australia and New Zealand),SDG region,true,2005,340209,164275,175934
+1835,Oceania (excluding Australia and New Zealand),SDG region,true,2010,370635,179357,191278
+1835,Oceania (excluding Australia and New Zealand),SDG region,true,2015,413281,200486,212795
+1835,Oceania (excluding Australia and New Zealand),SDG region,true,2020,449006,220060,228946
+1835,Oceania (excluding Australia and New Zealand),SDG region,true,2024,492013,244254,247759
+1836,Australia/New Zealand,SDG region,true,1990,580043,288529,291514
+1836,Australia/New Zealand,SDG region,true,1995,661841,329621,332220
+1836,Australia/New Zealand,SDG region,true,2000,765869,380777,385092
+1836,Australia/New Zealand,SDG region,true,2005,855565,430050,425515
+1836,Australia/New Zealand,SDG region,true,2010,982983,499295,483688
+1836,Australia/New Zealand,SDG region,true,2015,1078774,552222,526552
+1836,Australia/New Zealand,SDG region,true,2020,1100151,568141,532010
+1836,Australia/New Zealand,SDG region,true,2024,1110490,573608,536882
+1829,Europe and Northern America,SDG region,true,1990,51666993,23952936,27714057
+1829,Europe and Northern America,SDG region,true,1995,52157238,24062866,28094372
+1829,Europe and Northern America,SDG region,true,2000,50315576,23244920,27070656
+1829,Europe and Northern America,SDG region,true,2005,51450712,23929840,27520872
+1829,Europe and Northern America,SDG region,true,2010,54529079,25410348,29118731
+1829,Europe and Northern America,SDG region,true,2015,56052727,26272825,29779902
+1829,Europe and Northern America,SDG region,true,2020,57902217,27379096,30523121
+1829,Europe and Northern America,SDG region,true,2024,65535293,30679566,34855727
+901,More developed regions,Development group,true,1990,52957819,24558413,28399406
+901,More developed regions,Development group,true,1995,53730565,24806965,28923600
+901,More developed regions,Development group,true,2000,51928225,23980693,27947532
+901,More developed regions,Development group,true,2005,53170795,24744267,28426528
+901,More developed regions,Development group,true,2010,56421274,26318165,30103109
+901,More developed regions,Development group,true,2015,58075237,27238042,30837195
+901,More developed regions,Development group,true,2020,59929194,28349128,31580066
+901,More developed regions,Development group,true,2024,67653956,31688401,35965555
+902,Less developed regions,Development group,true,1990,87886589,46854872,41031717
+902,Less developed regions,Development group,true,1995,95824708,50931740,44892968
+902,Less developed regions,Development group,true,2000,106846557,56705767,50140790
+902,Less developed regions,Development group,true,2005,121964408,65258187,56706221
+902,Less developed regions,Development group,true,2010,145569003,77890519,67678484
+902,Less developed regions,Development group,true,2015,170304638,92307339,77997299
+902,Less developed regions,Development group,true,2020,192800975,104178032,88622943
+902,Less developed regions,Development group,true,2024,214302243,115210273,99091970
+941,Least developed countries,Development group,true,1990,27435009,14921795,12513214
+941,Least developed countries,Development group,true,1995,25578668,14031249,11547419
+941,Least developed countries,Development group,true,2000,25543216,14154091,11389125
+941,Least developed countries,Development group,true,2005,26817274,15180618,11636656
+941,Least developed countries,Development group,true,2010,32392176,18575823,13816353
+941,Least developed countries,Development group,true,2015,40964230,24132049,16832181
+941,Least developed countries,Development group,true,2020,46998295,27677205,19321090
+941,Least developed countries,Development group,true,2024,55077813,31809098,23268715
+934,"Less developed regions, excluding least developed countries",Development group,true,1990,60451580,31933077,28518503
+934,"Less developed regions, excluding least developed countries",Development group,true,1995,70246040,36900491,33345549
+934,"Less developed regions, excluding least developed countries",Development group,true,2000,81303341,42551676,38751665
+934,"Less developed regions, excluding least developed countries",Development group,true,2005,95147134,50077569,45069565
+934,"Less developed regions, excluding least developed countries",Development group,true,2010,113176827,59314696,53862131
+934,"Less developed regions, excluding least developed countries",Development group,true,2015,129340408,68175290,61165118
+934,"Less developed regions, excluding least developed countries",Development group,true,2020,145802680,76500827,69301853
+934,"Less developed regions, excluding least developed countries",Development group,true,2024,159224430,83401175,75823255
+948,"Less developed regions, excluding China",Development group,true,1990,82863656,44212465,38651191
+948,"Less developed regions, excluding China",Development group,true,1995,89956610,47912356,42044254
+948,"Less developed regions, excluding China",Development group,true,2000,99679979,53197864,46482115
+948,"Less developed regions, excluding China",Development group,true,2005,113483785,61244491,52239294
+948,"Less developed regions, excluding China",Development group,true,2010,135067900,73083131,61984769
+948,"Less developed regions, excluding China",Development group,true,2015,157998092,86752812,71245280
+948,"Less developed regions, excluding China",Development group,true,2020,179535098,98270630,81264468
+948,"Less developed regions, excluding China",Development group,true,2024,200378620,109060611,91318009
+1636,Land-locked Developing Countries (LLDC),Special group,true,1990,24230881,12419515,11811366
+1636,Land-locked Developing Countries (LLDC),Special group,true,1995,22746786,11669886,11076900
+1636,Land-locked Developing Countries (LLDC),Special group,true,2000,22106881,11517628,10589253
+1636,Land-locked Developing Countries (LLDC),Special group,true,2005,23055686,12073803,10981883
+1636,Land-locked Developing Countries (LLDC),Special group,true,2010,26019291,13435241,12584050
+1636,Land-locked Developing Countries (LLDC),Special group,true,2015,28412805,14806204,13606601
+1636,Land-locked Developing Countries (LLDC),Special group,true,2020,31499061,16373471,15125590
+1636,Land-locked Developing Countries (LLDC),Special group,true,2024,35204570,17986770,17217800
+1637,Small Island Developing States (SIDS),Special group,true,1990,4758273,2253029,2505244
+1637,Small Island Developing States (SIDS),Special group,true,1995,5678716,2641194,3037522
+1637,Small Island Developing States (SIDS),Special group,true,2000,6749895,3177302,3572593
+1637,Small Island Developing States (SIDS),Special group,true,2005,7350981,3439707,3911274
+1637,Small Island Developing States (SIDS),Special group,true,2010,8502622,3976193,4526429
+1637,Small Island Developing States (SIDS),Special group,true,2015,9708235,4582714,5125521
+1637,Small Island Developing States (SIDS),Special group,true,2020,10911697,5236023,5675674
+1637,Small Island Developing States (SIDS),Special group,true,2024,11966357,5741342,6225015
+5503,High-and-upper-middle-income countries,Income group,true,1990,81754405,39225798,42528607
+5503,High-and-upper-middle-income countries,Income group,true,1995,90077453,43321438,46756015
+5503,High-and-upper-middle-income countries,Income group,true,2000,95753859,46285267,49468592
+5503,High-and-upper-middle-income countries,Income group,true,2005,104656175,50860898,53795277
+5503,High-and-upper-middle-income countries,Income group,true,2010,116731625,56209059,60522566
+5503,High-and-upper-middle-income countries,Income group,true,2015,121435470,58037213,63398257
+5503,High-and-upper-middle-income countries,Income group,true,2020,127417359,61227466,66189893
+5503,High-and-upper-middle-income countries,Income group,true,2024,134002869,64613670,69389199
+5504,Low-and-Lower-middle-income countries,Income group,true,1990,58659599,31968416,26691183
+5504,Low-and-Lower-middle-income countries,Income group,true,1995,59014187,32178902,26835285
+5504,Low-and-Lower-middle-income countries,Income group,true,2000,62464239,34130898,28333341
+5504,Low-and-Lower-middle-income countries,Income group,true,2005,69844932,38833427,31011505
+5504,Low-and-Lower-middle-income countries,Income group,true,2010,84484855,47630008,36854847
+5504,Low-and-Lower-middle-income countries,Income group,true,2015,105941531,61026220,44915311
+5504,Low-and-Lower-middle-income countries,Income group,true,2020,119582624,68494079,51088545
+5504,Low-and-Lower-middle-income countries,Income group,true,2024,139360886,78111902,61248984
+1503,High-income countries,Income group,true,1990,35523301,16860009,18663292
+1503,High-income countries,Income group,true,1995,38139372,17984708,20154664
+1503,High-income countries,Income group,true,2000,38446678,18175944,20270734
+1503,High-income countries,Income group,true,2005,40433979,19352272,21081707
+1503,High-income countries,Income group,true,2010,44410942,21364555,23046387
+1503,High-income countries,Income group,true,2015,46996032,22756857,24239175
+1503,High-income countries,Income group,true,2020,48894061,23875225,25018836
+1503,High-income countries,Income group,true,2024,50882892,24920932,25961960
+1859,Low-and-middle-income countries,Income group,true,1990,104890703,54334205,50556498
+1859,Low-and-middle-income countries,Income group,true,1995,110952268,57515632,53436636
+1859,Low-and-middle-income countries,Income group,true,2000,119771420,62240221,57531199
+1859,Low-and-middle-income countries,Income group,true,2005,134067128,70342053,63725075
+1859,Low-and-middle-income countries,Income group,true,2010,156805538,82474512,74331026
+1859,Low-and-middle-income countries,Income group,true,2015,180380969,96306576,84074393
+1859,Low-and-middle-income countries,Income group,true,2020,198105922,105846320,92259602
+1859,Low-and-middle-income countries,Income group,true,2024,222480863,117804640,104676223
+1517,Middle-income countries,Income group,true,1990,86630477,44533895,42096582
+1517,Middle-income countries,Income group,true,1995,95012245,48889581,46122664
+1517,Middle-income countries,Income group,true,2000,104697518,53962458,50735060
+1517,Middle-income countries,Income group,true,2005,118710367,61692618,57017749
+1517,Middle-income countries,Income group,true,2010,137956115,71953194,66002921
+1517,Middle-income countries,Income group,true,2015,151670041,80264288,71405753
+1517,Middle-income countries,Income group,true,2020,162988340,86374569,76613771
+1517,Middle-income countries,Income group,true,2024,181368098,95486665,85881433
+1502,Upper-middle-income countries,Income group,true,1990,46231104,22365789,23865315
+1502,Upper-middle-income countries,Income group,true,1995,51938081,25336730,26601351
+1502,Upper-middle-income countries,Income group,true,2000,57307181,28109323,29197858
+1502,Upper-middle-income countries,Income group,true,2005,64222196,31508626,32713570
+1502,Upper-middle-income countries,Income group,true,2010,72320683,34844504,37476179
+1502,Upper-middle-income countries,Income group,true,2015,74439438,35280356,39159082
+1502,Upper-middle-income countries,Income group,true,2020,78523298,37352241,41171057
+1502,Upper-middle-income countries,Income group,true,2024,83119977,39692738,43427239
+1501,Lower-middle-income countries,Income group,true,1990,40399373,22168106,18231267
+1501,Lower-middle-income countries,Income group,true,1995,43074164,23552851,19521313
+1501,Lower-middle-income countries,Income group,true,2000,47390337,25853135,21537202
+1501,Lower-middle-income countries,Income group,true,2005,54488171,30183992,24304179
+1501,Lower-middle-income countries,Income group,true,2010,65635432,37108690,28526742
+1501,Lower-middle-income countries,Income group,true,2015,77230603,44983932,32246671
+1501,Lower-middle-income countries,Income group,true,2020,84465042,49022328,35442714
+1501,Lower-middle-income countries,Income group,true,2024,98248121,55793927,42454194
+1500,Low-income countries,Income group,true,1990,18260226,9800310,8459916
+1500,Low-income countries,Income group,true,1995,15940023,8626051,7313972
+1500,Low-income countries,Income group,true,2000,15073902,8277763,6796139
+1500,Low-income countries,Income group,true,2005,15356761,8649435,6707326
+1500,Low-income countries,Income group,true,2010,18849423,10521318,8328105
+1500,Low-income countries,Income group,true,2015,28710928,16042288,12668640
+1500,Low-income countries,Income group,true,2020,35117582,19471751,15645831
+1500,Low-income countries,Income group,true,2024,41112765,22317975,18794790
+1518,No income group available,Income group,true,1990,422894,215703,207191
+1518,No income group available,Income group,true,1995,455265,234724,220541
+1518,No income group available,Income group,true,2000,547447,266375,281072
+1518,No income group available,Income group,true,2005,625608,304692,320916
+1518,No income group available,Income group,true,2010,763515,365490,398025
+1518,No income group available,Income group,true,2015,991458,477550,513908
+1518,No income group available,Income group,true,2020,5718277,2800962,2917315
+1518,No income group available,Income group,true,2024,8580070,4168216,4411854
+903,Africa,Geographic region,true,1990,19677870,10781916,8895954
+903,Africa,Geographic region,true,1995,21240099,11634852,9605247
+903,Africa,Geographic region,true,2000,21162547,11656118,9506429
+903,Africa,Geographic region,true,2005,24080357,13539109,10541248
+903,Africa,Geographic region,true,2010,27829220,15582478,12246742
+903,Africa,Geographic region,true,2015,34659532,19334881,15324651
+903,Africa,Geographic region,true,2020,40006733,22151208,17855525
+903,Africa,Geographic region,true,2024,45750673,24975177,20775496
+910,Eastern Africa,Subregion,true,1990,7092040,3637781,3454259
+910,Eastern Africa,Subregion,true,1995,7113173,3659432,3453741
+910,Eastern Africa,Subregion,true,2000,5613465,2923326,2690139
+910,Eastern Africa,Subregion,true,2005,5591977,3025140,2566837
+910,Eastern Africa,Subregion,true,2010,6697584,3515748,3181836
+910,Eastern Africa,Subregion,true,2015,9034394,4706619,4327775
+910,Eastern Africa,Subregion,true,2020,11321072,5851485,5469587
+910,Eastern Africa,Subregion,true,2024,13218873,6713546,6505327
+108,Burundi,Country/Area,false,1990,342568,173978,168590
+108,Burundi,Country/Area,false,1995,549487,279168,270319
+108,Burundi,Country/Area,false,2000,802113,410722,391391
+108,Burundi,Country/Area,false,2005,651030,403804,247226
+108,Burundi,Country/Area,false,2010,290788,148155,142633
+108,Burundi,Country/Area,false,2015,444013,221544,222469
+108,Burundi,Country/Area,false,2020,552134,277763,274371
+108,Burundi,Country/Area,false,2024,576530,287483,289047
+174,Comoros,Country/Area,false,1990,32522,19161,13361
+174,Comoros,Country/Area,false,1995,48072,27185,20887
+174,Comoros,Country/Area,false,2000,73404,39193,34211
+174,Comoros,Country/Area,false,2005,97008,50259,46749
+174,Comoros,Country/Area,false,2010,111510,55771,55739
+174,Comoros,Country/Area,false,2015,188715,88924,99791
+174,Comoros,Country/Area,false,2020,260848,122490,138358
+174,Comoros,Country/Area,false,2024,367574,169412,198162
+262,Djibouti,Country/Area,false,1990,1963,1110,853
+262,Djibouti,Country/Area,false,1995,20005,10014,9991
+262,Djibouti,Country/Area,false,2000,3751,2081,1670
+262,Djibouti,Country/Area,false,2005,2421,1505,916
+262,Djibouti,Country/Area,false,2010,2577,1617,960
+262,Djibouti,Country/Area,false,2015,2537,1619,918
+262,Djibouti,Country/Area,false,2020,2866,1828,1038
+262,Djibouti,Country/Area,false,2024,3576,2225,1351
+232,Eritrea,Country/Area,false,1990,156294,81488,74806
+232,Eritrea,Country/Area,false,1995,370422,194841,175581
+232,Eritrea,Country/Area,false,2000,505394,252639,252755
+232,Eritrea,Country/Area,false,2005,267114,136291,130823
+232,Eritrea,Country/Area,false,2010,283312,151892,131420
+232,Eritrea,Country/Area,false,2015,478597,260474,218123
+232,Eritrea,Country/Area,false,2020,663275,353341,309934
+232,Eritrea,Country/Area,false,2024,912792,477709,435083
+231,Ethiopia,Country/Area,false,1990,1630810,812197,818613
+231,Ethiopia,Country/Area,false,1995,727374,349704,377670
+231,Ethiopia,Country/Area,false,2000,418923,211941,206982
+231,Ethiopia,Country/Area,false,2005,493987,248834,245153
+231,Ethiopia,Country/Area,false,2010,666181,334716,331465
+231,Ethiopia,Country/Area,false,2015,896584,444569,452015
+231,Ethiopia,Country/Area,false,2020,1075343,551011,524332
+231,Ethiopia,Country/Area,false,2024,1240645,620413,620232
+404,Kenya,Country/Area,false,1990,238008,120110,117898
+404,Kenya,Country/Area,false,1995,249228,122890,126338
+404,Kenya,Country/Area,false,2000,296430,149909,146521
+404,Kenya,Country/Area,false,2005,346666,172511,174155
+404,Kenya,Country/Area,false,2010,390142,191036,199106
+404,Kenya,Country/Area,false,2015,452369,213943,238426
+404,Kenya,Country/Area,false,2020,483045,230390,252655
+404,Kenya,Country/Area,false,2024,540466,253795,286671
+450,Madagascar,Country/Area,false,1990,82170,39036,43134
+450,Madagascar,Country/Area,false,1995,98560,45303,53257
+450,Madagascar,Country/Area,false,2000,119159,52816,66343
+450,Madagascar,Country/Area,false,2005,143188,62177,81011
+450,Madagascar,Country/Area,false,2010,156279,67395,88884
+450,Madagascar,Country/Area,false,2015,175803,73683,102120
+450,Madagascar,Country/Area,false,2020,196997,81616,115381
+450,Madagascar,Country/Area,false,2024,212455,86730,125725
+454,Malawi,Country/Area,false,1990,138206,85351,52855
+454,Malawi,Country/Area,false,1995,134253,79273,54980
+454,Malawi,Country/Area,false,2000,167695,99339,68356
+454,Malawi,Country/Area,false,2005,216125,129323,86802
+454,Malawi,Country/Area,false,2010,259343,157895,101448
+454,Malawi,Country/Area,false,2015,307175,190908,116267
+454,Malawi,Country/Area,false,2020,372914,230843,142071
+454,Malawi,Country/Area,false,2024,427573,259053,168520
+480,Mauritius,Country/Area,false,1990,64202,29599,34603
+480,Mauritius,Country/Area,false,1995,72122,32594,39528
+480,Mauritius,Country/Area,false,2000,77904,34403,43501
+480,Mauritius,Country/Area,false,2005,88522,39267,49255
+480,Mauritius,Country/Area,false,2010,102296,45825,56471
+480,Mauritius,Country/Area,false,2015,109779,48482,61297
+480,Mauritius,Country/Area,false,2020,112089,48716,63373
+480,Mauritius,Country/Area,false,2024,114314,49140,65174
+175,Mayotte,Country/Area,false,1990,1835,986,849
+175,Mayotte,Country/Area,false,1995,3937,1948,1989
+175,Mayotte,Country/Area,false,2000,6214,2976,3238
+175,Mayotte,Country/Area,false,2005,6468,3137,3331
+175,Mayotte,Country/Area,false,2010,6336,3109,3227
+175,Mayotte,Country/Area,false,2015,6545,3199,3346
+175,Mayotte,Country/Area,false,2020,6767,3305,3462
+175,Mayotte,Country/Area,false,2024,6960,3399,3561
+508,Mozambique,Country/Area,false,1990,1989048,1051629,937419
+508,Mozambique,Country/Area,false,1995,761443,461526,299917
+508,Mozambique,Country/Area,false,2000,650229,395729,254500
+508,Mozambique,Country/Area,false,2005,641039,394322,246717
+508,Mozambique,Country/Area,false,2010,655516,405656,249860
+508,Mozambique,Country/Area,false,2015,671672,409821,261851
+508,Mozambique,Country/Area,false,2020,689058,416908,272150
+508,Mozambique,Country/Area,false,2024,702796,419475,283321
+638,Réunion,Country/Area,false,1990,3903,2173,1730
+638,Réunion,Country/Area,false,1995,3639,1902,1737
+638,Réunion,Country/Area,false,2000,3078,1497,1581
+638,Réunion,Country/Area,false,2005,2624,1178,1446
+638,Réunion,Country/Area,false,2010,2425,1023,1402
+638,Réunion,Country/Area,false,2015,2364,966,1398
+638,Réunion,Country/Area,false,2020,2336,953,1383
+638,Réunion,Country/Area,false,2024,2357,961,1396
+646,Rwanda,Country/Area,false,1990,584280,292944,291336
+646,Rwanda,Country/Area,false,1995,2109879,1044957,1064922
+646,Rwanda,Country/Area,false,2000,346850,171343,175507
+646,Rwanda,Country/Area,false,2005,293186,144075,149111
+646,Rwanda,Country/Area,false,2010,334656,161405,173251
+646,Rwanda,Country/Area,false,2015,496392,243270,253122
+646,Rwanda,Country/Area,false,2020,486754,237356,249398
+646,Rwanda,Country/Area,false,2024,539046,261246,277800
+690,Seychelles,Country/Area,false,1990,10497,5114,5383
+690,Seychelles,Country/Area,false,1995,13042,6376,6666
+690,Seychelles,Country/Area,false,2000,14346,6840,7506
+690,Seychelles,Country/Area,false,2005,18364,8148,10216
+690,Seychelles,Country/Area,false,2010,20399,9025,11374
+690,Seychelles,Country/Area,false,2015,21141,9417,11724
+690,Seychelles,Country/Area,false,2020,21722,9785,11937
+690,Seychelles,Country/Area,false,2024,22191,10036,12155
+706,Somalia,Country/Area,false,1990,599233,306905,292328
+706,Somalia,Country/Area,false,1995,791721,417796,373925
+706,Somalia,Country/Area,false,2000,758781,405626,353155
+706,Somalia,Country/Area,false,2005,756046,425027,331019
+706,Somalia,Country/Area,false,2010,1237640,666247,571393
+706,Somalia,Country/Area,false,2015,1719780,913531,806249
+706,Somalia,Country/Area,false,2020,1701493,920061,781432
+706,Somalia,Country/Area,false,2024,1935594,1040156,895438
+728,South Sudan,Country/Area,false,1990,479199,236911,242288
+728,South Sudan,Country/Area,false,1995,266027,135530,130497
+728,South Sudan,Country/Area,false,2000,283331,143415,139916
+728,South Sudan,Country/Area,false,2005,211198,108809,102389
+728,South Sudan,Country/Area,false,2010,321713,162622,159091
+728,South Sudan,Country/Area,false,2015,853845,424161,429684
+728,South Sudan,Country/Area,false,2020,2374400,1165824,1208576
+728,South Sudan,Country/Area,false,2024,3168836,1524428,1644408
+800,Uganda,Country/Area,false,1990,247275,124951,122324
+800,Uganda,Country/Area,false,1995,294857,144208,150649
+800,Uganda,Country/Area,false,2000,446491,219608,226883
+800,Uganda,Country/Area,false,2005,477529,240629,236900
+800,Uganda,Country/Area,false,2010,582479,285799,296680
+800,Uganda,Country/Area,false,2015,619064,306130,312934
+800,Uganda,Country/Area,false,2020,586241,291369,294872
+800,Uganda,Country/Area,false,2024,578034,286788,291246
+834,United Republic of Tanzania,Country/Area,false,1990,194717,102715,92002
+834,United Republic of Tanzania,Country/Area,false,1995,210718,109507,101211
+834,United Republic of Tanzania,Country/Area,false,2000,192774,97206,95568
+834,United Republic of Tanzania,Country/Area,false,2005,202455,103308,99147
+834,United Republic of Tanzania,Country/Area,false,2010,208185,104989,103196
+834,United Republic of Tanzania,Country/Area,false,2015,221603,114527,107076
+834,United Republic of Tanzania,Country/Area,false,2020,219530,113183,106347
+834,United Republic of Tanzania,Country/Area,false,2024,225017,116451,108566
+894,Zambia,Country/Area,false,1990,73861,36991,36870
+894,Zambia,Country/Area,false,1995,116003,55517,60486
+894,Zambia,Country/Area,false,2000,125019,60303,64716
+894,Zambia,Country/Area,false,2005,133582,65070,68512
+894,Zambia,Country/Area,false,2010,134473,65121,69352
+894,Zambia,Country/Area,false,2015,128590,62864,65726
+894,Zambia,Country/Area,false,2020,122981,61360,61621
+894,Zambia,Country/Area,false,2024,122793,61426,61367
+716,Zimbabwe,Country/Area,false,1990,221449,114432,107017
+716,Zimbabwe,Country/Area,false,1995,272384,139193,133191
+716,Zimbabwe,Country/Area,false,2000,321579,165740,155839
+716,Zimbabwe,Country/Area,false,2005,543425,287466,255959
+716,Zimbabwe,Country/Area,false,2010,931334,496450,434884
+716,Zimbabwe,Country/Area,false,2015,1237826,674587,563239
+716,Zimbabwe,Country/Area,false,2020,1390279,733383,656896
+716,Zimbabwe,Country/Area,false,2024,1519324,783220,736104
+911,Middle Africa,Subregion,true,1990,1771850,881502,890348
+911,Middle Africa,Subregion,true,1995,1690429,845927,844502
+911,Middle Africa,Subregion,true,2000,2267420,1133878,1133542
+911,Middle Africa,Subregion,true,2005,2544029,1304454,1239575
+911,Middle Africa,Subregion,true,2010,2775253,1384244,1391009
+911,Middle Africa,Subregion,true,2015,3546465,1788237,1758228
+911,Middle Africa,Subregion,true,2020,4264915,2155076,2109839
+911,Middle Africa,Subregion,true,2024,4792635,2386084,2406551
+24,Angola,Country/Area,false,1990,799084,390621,408463
+24,Angola,Country/Area,false,1995,656106,327119,328987
+24,Angola,Country/Area,false,2000,873474,437359,436115
+24,Angola,Country/Area,false,2005,663380,328813,334567
+24,Angola,Country/Area,false,2010,579968,288087,291881
+24,Angola,Country/Area,false,2015,518695,257402,261293
+24,Angola,Country/Area,false,2020,549257,274511,274746
+24,Angola,Country/Area,false,2024,616967,309092,307875
+120,Cameroon,Country/Area,false,1990,92391,49277,43114
+120,Cameroon,Country/Area,false,1995,108473,56570,51903
+120,Cameroon,Country/Area,false,2000,131985,67391,64594
+120,Cameroon,Country/Area,false,2005,167265,81634,85631
+120,Cameroon,Country/Area,false,2010,214405,103006,111399
+120,Cameroon,Country/Area,false,2015,275824,135003,140821
+120,Cameroon,Country/Area,false,2020,357087,176530,180557
+120,Cameroon,Country/Area,false,2024,409677,200975,208702
+140,Central African Republic,Country/Area,false,1990,37143,19492,17651
+140,Central African Republic,Country/Area,false,1995,39510,20179,19331
+140,Central African Republic,Country/Area,false,2000,44980,22342,22638
+140,Central African Republic,Country/Area,false,2005,115287,53555,61732
+140,Central African Republic,Country/Area,false,2010,228473,111777,116696
+140,Central African Republic,Country/Area,false,2015,666056,338495,327561
+140,Central African Republic,Country/Area,false,2020,794362,398836,395526
+140,Central African Republic,Country/Area,false,2024,905808,454804,451004
+148,Chad,Country/Area,false,1990,329970,164888,165082
+148,Chad,Country/Area,false,1995,217609,109780,107829
+148,Chad,Country/Area,false,2000,202762,105189,97573
+148,Chad,Country/Area,false,2005,201982,108924,93058
+148,Chad,Country/Area,false,2010,191459,105516,85943
+148,Chad,Country/Area,false,2015,179293,97493,81800
+148,Chad,Country/Area,false,2020,208110,111459,96651
+148,Chad,Country/Area,false,2024,292298,153821,138477
+178,Congo,Country/Area,false,1990,64367,33713,30654
+178,Congo,Country/Area,false,1995,88142,45629,42513
+178,Congo,Country/Area,false,2000,118262,60929,57333
+178,Congo,Country/Area,false,2005,160242,81066,79176
+178,Congo,Country/Area,false,2010,169150,85930,83220
+178,Congo,Country/Area,false,2015,201319,101227,100092
+178,Congo,Country/Area,false,2020,220301,110435,109866
+178,Congo,Country/Area,false,2024,231080,111794,119286
+180,Democratic Republic of the Congo,Country/Area,false,1990,393133,196104,197029
+180,Democratic Republic of the Congo,Country/Area,false,1995,505090,249969,255121
+180,Democratic Republic of the Congo,Country/Area,false,2000,794799,392146,402653
+180,Democratic Republic of the Congo,Country/Area,false,2005,1097069,584163,512906
+180,Democratic Republic of the Congo,Country/Area,false,2010,1242847,619316,623531
+180,Democratic Republic of the Congo,Country/Area,false,2015,1512153,760445,751708
+180,Democratic Republic of the Congo,Country/Area,false,2020,1916852,972765,944087
+180,Democratic Republic of the Congo,Country/Area,false,2024,2097387,1035661,1061726
+226,Equatorial Guinea,Country/Area,false,1990,27829,13690,14139
+226,Equatorial Guinea,Country/Area,false,1995,40029,19396,20633
+226,Equatorial Guinea,Country/Area,false,2000,57049,27228,29821
+226,Equatorial Guinea,Country/Area,false,2005,71228,33660,37568
+226,Equatorial Guinea,Country/Area,false,2010,83286,39658,43628
+226,Equatorial Guinea,Country/Area,false,2015,116053,62508,53545
+226,Equatorial Guinea,Country/Area,false,2020,127021,67943,59078
+226,Equatorial Guinea,Country/Area,false,2024,136825,72854,63971
+266,Gabon,Country/Area,false,1990,14265,7113,7152
+266,Gabon,Country/Area,false,1995,16602,8298,8304
+266,Gabon,Country/Area,false,2000,19695,9730,9965
+266,Gabon,Country/Area,false,2005,39376,19452,19924
+266,Gabon,Country/Area,false,2010,36042,17174,18868
+266,Gabon,Country/Area,false,2015,43401,20013,23388
+266,Gabon,Country/Area,false,2020,54053,24468,29585
+266,Gabon,Country/Area,false,2024,61160,27281,33879
+678,Sao Tome and Principe,Country/Area,false,1990,13668,6604,7064
+678,Sao Tome and Principe,Country/Area,false,1995,18868,8987,9881
+678,Sao Tome and Principe,Country/Area,false,2000,24414,11564,12850
+678,Sao Tome and Principe,Country/Area,false,2005,28200,13187,15013
+678,Sao Tome and Principe,Country/Area,false,2010,29623,13780,15843
+678,Sao Tome and Principe,Country/Area,false,2015,33671,15651,18020
+678,Sao Tome and Principe,Country/Area,false,2020,37872,18129,19743
+678,Sao Tome and Principe,Country/Area,false,2024,41433,19802,21631
+912,Northern Africa,Subregion,true,1990,5553208,3322958,2230250
+912,Northern Africa,Subregion,true,1995,6056357,3614673,2441684
+912,Northern Africa,Subregion,true,2000,6577634,3918133,2659501
+912,Northern Africa,Subregion,true,2005,8075940,4860255,3215685
+912,Northern Africa,Subregion,true,2010,9585925,5842834,3743091
+912,Northern Africa,Subregion,true,2015,11895930,7268030,4627900
+912,Northern Africa,Subregion,true,2020,12871776,7775953,5095823
+912,Northern Africa,Subregion,true,2024,15089063,8928232,6160831
+12,Algeria,Country/Area,false,1990,1458505,768315,690190
+12,Algeria,Country/Area,false,1995,1424971,740613,684358
+12,Algeria,Country/Area,false,2000,1427791,736402,691389
+12,Algeria,Country/Area,false,2005,1554741,801670,753071
+12,Algeria,Country/Area,false,2010,1604582,818388,786194
+12,Algeria,Country/Area,false,2015,1662433,835269,827164
+12,Algeria,Country/Area,false,2020,1732822,866082,866740
+12,Algeria,Country/Area,false,2024,1780399,880689,899710
+818,Egypt,Country/Area,false,1990,1630728,1172178,458550
+818,Egypt,Country/Area,false,1995,1750423,1256888,493535
+818,Egypt,Country/Area,false,2000,1921183,1370763,550420
+818,Egypt,Country/Area,false,2005,2371080,1712048,659032
+818,Egypt,Country/Area,false,2010,3213308,2311201,902107
+818,Egypt,Country/Area,false,2015,4193177,3001704,1191473
+818,Egypt,Country/Area,false,2020,4454277,3161577,1292700
+818,Egypt,Country/Area,false,2024,4820002,3393862,1426140
+434,Libya,Country/Area,false,1990,78841,39504,39337
+434,Libya,Country/Area,false,1995,81041,40730,40311
+434,Libya,Country/Area,false,2000,80451,40350,40101
+434,Libya,Country/Area,false,2005,81361,40881,40480
+434,Libya,Country/Area,false,2010,99826,51184,48642
+434,Libya,Country/Area,false,2015,119270,62083,57187
+434,Libya,Country/Area,false,2020,145103,77541,67562
+434,Libya,Country/Area,false,2024,156874,81763,75111
+504,Morocco,Country/Area,false,1990,1297857,710410,587447
+504,Morocco,Country/Area,false,1995,1506124,821987,684137
+504,Morocco,Country/Area,false,2000,1756024,963112,792912
+504,Morocco,Country/Area,false,2005,2291145,1282170,1008975
+504,Morocco,Country/Area,false,2010,2733747,1493945,1239802
+504,Morocco,Country/Area,false,2015,2907733,1538583,1369150
+504,Morocco,Country/Area,false,2020,3293170,1726175,1566995
+504,Morocco,Country/Area,false,2024,3627829,1903013,1724816
+729,Sudan,Country/Area,false,1990,465978,290072,175906
+729,Sudan,Country/Area,false,1995,660265,406553,253712
+729,Sudan,Country/Area,false,2000,743460,451147,292313
+729,Sudan,Country/Area,false,2005,1119655,657225,462430
+729,Sudan,Country/Area,false,2010,1194477,757105,437372
+729,Sudan,Country/Area,false,2015,2209101,1383443,825658
+729,Sudan,Country/Area,false,2020,2378503,1467145,911358
+729,Sudan,Country/Area,false,2024,3786603,2168876,1617727
+788,Tunisia,Country/Area,false,1990,453179,249877,203302
+788,Tunisia,Country/Area,false,1995,466515,256098,210417
+788,Tunisia,Country/Area,false,2000,482798,265350,217448
+788,Tunisia,Country/Area,false,2005,526777,294307,232470
+788,Tunisia,Country/Area,false,2010,569831,321095,248736
+788,Tunisia,Country/Area,false,2015,619432,349355,270077
+788,Tunisia,Country/Area,false,2020,674089,375137,298952
+788,Tunisia,Country/Area,false,2024,715249,393363,321886
+732,Western Sahara,Country/Area,false,1990,168120,92602,75518
+732,Western Sahara,Country/Area,false,1995,167018,91804,75214
+732,Western Sahara,Country/Area,false,2000,165927,91009,74918
+732,Western Sahara,Country/Area,false,2005,131181,71954,59227
+732,Western Sahara,Country/Area,false,2010,170154,89916,80238
+732,Western Sahara,Country/Area,false,2015,184784,97593,87191
+732,Western Sahara,Country/Area,false,2020,193812,102296,91516
+732,Western Sahara,Country/Area,false,2024,202107,106666,95441
+913,Southern Africa,Subregion,true,1990,526813,314670,212143
+913,Southern Africa,Subregion,true,1995,562868,321717,241151
+913,Southern Africa,Subregion,true,2000,712756,368109,344647
+913,Southern Africa,Subregion,true,2005,855864,433655,422209
+913,Southern Africa,Subregion,true,2010,969080,478781,490299
+913,Southern Africa,Subregion,true,2015,1064677,521504,543173
+913,Southern Africa,Subregion,true,2020,1201659,588290,613369
+913,Southern Africa,Subregion,true,2024,1321401,643616,677785
+72,Botswana,Country/Area,false,1990,23982,17577,6405
+72,Botswana,Country/Area,false,1995,17487,12490,4997
+72,Botswana,Country/Area,false,2000,22155,13698,8457
+72,Botswana,Country/Area,false,2005,22158,12283,9875
+72,Botswana,Country/Area,false,2010,19869,10398,9471
+72,Botswana,Country/Area,false,2015,18161,9363,8798
+72,Botswana,Country/Area,false,2020,17397,8938,8459
+72,Botswana,Country/Area,false,2024,16731,8550,8181
+748,Eswatini,Country/Area,false,1990,31331,21772,9559
+748,Eswatini,Country/Area,false,1995,28204,20125,8079
+748,Eswatini,Country/Area,false,2000,29821,20607,9214
+748,Eswatini,Country/Area,false,2005,33323,20612,12711
+748,Eswatini,Country/Area,false,2010,37292,20293,16999
+748,Eswatini,Country/Area,false,2015,28381,14266,14115
+748,Eswatini,Country/Area,false,2020,19033,9033,10000
+748,Eswatini,Country/Area,false,2024,11561,5348,6213
+426,Lesotho,Country/Area,false,1990,130251,106335,23916
+426,Lesotho,Country/Area,false,1995,122192,92708,29484
+426,Lesotho,Country/Area,false,2000,121214,70076,51138
+426,Lesotho,Country/Area,false,2005,138931,71113,67818
+426,Lesotho,Country/Area,false,2010,161987,79186,82801
+426,Lesotho,Country/Area,false,2015,191588,89121,102467
+426,Lesotho,Country/Area,false,2020,224803,99017,125786
+426,Lesotho,Country/Area,false,2024,246938,104128,142810
+516,Namibia,Country/Area,false,1990,45857,23524,22333
+516,Namibia,Country/Area,false,1995,36999,18210,18789
+516,Namibia,Country/Area,false,2000,44921,21886,23035
+516,Namibia,Country/Area,false,2005,47680,23578,24102
+516,Namibia,Country/Area,false,2010,45530,23292,22238
+516,Namibia,Country/Area,false,2015,43728,22268,21460
+516,Namibia,Country/Area,false,2020,42223,20896,21327
+516,Namibia,Country/Area,false,2024,40371,19509,20862
+710,South Africa,Country/Area,false,1990,295392,145462,149930
+710,South Africa,Country/Area,false,1995,357986,178184,179802
+710,South Africa,Country/Area,false,2000,494645,241842,252803
+710,South Africa,Country/Area,false,2005,613772,306069,307703
+710,South Africa,Country/Area,false,2010,704402,345612,358790
+710,South Africa,Country/Area,false,2015,782819,386486,396333
+710,South Africa,Country/Area,false,2020,898203,450406,447797
+710,South Africa,Country/Area,false,2024,1005800,506081,499719
+914,Western Africa,Subregion,true,1990,4733959,2625005,2108954
+914,Western Africa,Subregion,true,1995,5817272,3193103,2624169
+914,Western Africa,Subregion,true,2000,5991272,3312672,2678600
+914,Western Africa,Subregion,true,2005,7012547,3915605,3096942
+914,Western Africa,Subregion,true,2010,7801378,4360871,3440507
+914,Western Africa,Subregion,true,2015,9118066,5050491,4067575
+914,Western Africa,Subregion,true,2020,10347311,5780404,4566907
+914,Western Africa,Subregion,true,2024,11328701,6303699,5025002
+204,Benin,Country/Area,false,1990,226170,124291,101879
+204,Benin,Country/Area,false,1995,265968,145273,120695
+204,Benin,Country/Area,false,2000,321244,173067,148177
+204,Benin,Country/Area,false,2005,496572,278228,218344
+204,Benin,Country/Area,false,2010,533981,295989,237992
+204,Benin,Country/Area,false,2015,628871,339959,288912
+204,Benin,Country/Area,false,2020,678375,365406,312969
+204,Benin,Country/Area,false,2024,726530,390441,336089
+854,Burkina Faso,Country/Area,false,1990,1015890,607228,408662
+854,Burkina Faso,Country/Area,false,1995,1152082,691220,460862
+854,Burkina Faso,Country/Area,false,2000,1297567,777242,520325
+854,Burkina Faso,Country/Area,false,2005,1443306,865452,577854
+854,Burkina Faso,Country/Area,false,2010,1601296,958091,643205
+854,Burkina Faso,Country/Area,false,2015,1759971,1053084,706887
+854,Burkina Faso,Country/Area,false,2020,1919400,1148305,771095
+854,Burkina Faso,Country/Area,false,2024,2050050,1225632,824418
+132,Cabo Verde,Country/Area,false,1990,51800,26205,25595
+132,Cabo Verde,Country/Area,false,1995,63673,31516,32157
+132,Cabo Verde,Country/Area,false,2000,76121,37110,39011
+132,Cabo Verde,Country/Area,false,2005,92475,43801,48674
+132,Cabo Verde,Country/Area,false,2010,99281,46091,53190
+132,Cabo Verde,Country/Area,false,2015,116450,52636,63814
+132,Cabo Verde,Country/Area,false,2020,133491,61264,72227
+132,Cabo Verde,Country/Area,false,2024,146396,66502,79894
+384,Côte d'Ivoire,Country/Area,false,1990,353717,180988,172729
+384,Côte d'Ivoire,Country/Area,false,1995,433736,221299,212437
+384,Côte d'Ivoire,Country/Area,false,2000,525165,263553,261612
+384,Côte d'Ivoire,Country/Area,false,2005,698103,342947,355156
+384,Côte d'Ivoire,Country/Area,false,2010,902169,442435,459734
+384,Côte d'Ivoire,Country/Area,false,2015,1025536,505233,520303
+384,Côte d'Ivoire,Country/Area,false,2020,1129849,562754,567095
+384,Côte d'Ivoire,Country/Area,false,2024,1211422,603378,608044
+270,Gambia,Country/Area,false,1990,14218,7505,6713
+270,Gambia,Country/Area,false,1995,16789,9155,7634
+270,Gambia,Country/Area,false,2000,19940,11304,8636
+270,Gambia,Country/Area,false,2005,27073,17929,9144
+270,Gambia,Country/Area,false,2010,34151,23889,10262
+270,Gambia,Country/Area,false,2015,38925,27600,11325
+270,Gambia,Country/Area,false,2020,61390,48836,12554
+270,Gambia,Country/Area,false,2024,72452,58842,13610
+288,Ghana,Country/Area,false,1990,344686,161557,183129
+288,Ghana,Country/Area,false,1995,361700,173807,187893
+288,Ghana,Country/Area,false,2000,445447,221497,223950
+288,Ghana,Country/Area,false,2005,606700,315868,290832
+288,Ghana,Country/Area,false,2010,718300,369133,349167
+288,Ghana,Country/Area,false,2015,846131,431123,415008
+288,Ghana,Country/Area,false,2020,963019,500061,462958
+288,Ghana,Country/Area,false,2024,1055494,544928,510566
+324,Guinea,Country/Area,false,1990,334951,194881,140070
+324,Guinea,Country/Area,false,1995,339388,196264,143124
+324,Guinea,Country/Area,false,2000,339435,193958,145477
+324,Guinea,Country/Area,false,2005,345573,197617,147956
+324,Guinea,Country/Area,false,2010,382773,217793,164980
+324,Guinea,Country/Area,false,2015,416953,234438,182515
+324,Guinea,Country/Area,false,2020,473409,273787,199622
+324,Guinea,Country/Area,false,2024,508203,295787,212416
+624,Guinea-Bissau,Country/Area,false,1990,45577,21469,24108
+624,Guinea-Bissau,Country/Area,false,1995,57547,28218,29329
+624,Guinea-Bissau,Country/Area,false,2000,66613,35596,31017
+624,Guinea-Bissau,Country/Area,false,2005,73544,38565,34979
+624,Guinea-Bissau,Country/Area,false,2010,78973,40315,38658
+624,Guinea-Bissau,Country/Area,false,2015,86283,43724,42559
+624,Guinea-Bissau,Country/Area,false,2020,98064,51612,46452
+624,Guinea-Bissau,Country/Area,false,2024,103999,54555,49444
+430,Liberia,Country/Area,false,1990,539145,269364,269781
+430,Liberia,Country/Area,false,1995,562699,274417,288282
+430,Liberia,Country/Area,false,2000,270603,129604,140999
+430,Liberia,Country/Area,false,2005,349718,167780,181938
+430,Liberia,Country/Area,false,2010,186132,90511,95621
+430,Liberia,Country/Area,false,2015,150490,74671,75819
+430,Liberia,Country/Area,false,2020,147341,73920,73421
+430,Liberia,Country/Area,false,2024,145919,73483,72436
+466,Mali,Country/Area,false,1990,587626,342972,244654
+466,Mali,Country/Area,false,1995,743318,426020,317298
+466,Mali,Country/Area,false,2000,706904,411033,295871
+466,Mali,Country/Area,false,2005,822077,483463,338614
+466,Mali,Country/Area,false,2010,897610,527421,370189
+466,Mali,Country/Area,false,2015,1117148,653464,463684
+466,Mali,Country/Area,false,2020,1200058,710576,489482
+466,Mali,Country/Area,false,2024,1292519,769623,522896
+478,Mauritania,Country/Area,false,1990,111270,58098,53172
+478,Mauritania,Country/Area,false,1995,127054,67165,59889
+478,Mauritania,Country/Area,false,2000,81064,46219,34845
+478,Mauritania,Country/Area,false,2005,69192,38779,30413
+478,Mauritania,Country/Area,false,2010,73350,41792,31558
+478,Mauritania,Country/Area,false,2015,73527,42373,31154
+478,Mauritania,Country/Area,false,2020,86409,49608,36801
+478,Mauritania,Country/Area,false,2024,91705,52557,39148
+562,Niger,Country/Area,false,1990,162733,110135,52598
+562,Niger,Country/Area,false,1995,189413,126784,62629
+562,Niger,Country/Area,false,2000,219232,144011,75221
+562,Niger,Country/Area,false,2005,317174,201174,116000
+562,Niger,Country/Area,false,2010,350773,221030,129743
+562,Niger,Country/Area,false,2015,390945,242345,148600
+562,Niger,Country/Area,false,2020,416964,258632,158332
+562,Niger,Country/Area,false,2024,439378,272236,167142
+566,Nigeria,Country/Area,false,1990,394107,216568,177539
+566,Nigeria,Country/Area,false,1995,467021,261521,205500
+566,Nigeria,Country/Area,false,2000,542140,298175,243965
+566,Nigeria,Country/Area,false,2005,763991,426869,337122
+566,Nigeria,Country/Area,false,2010,978678,536809,441869
+566,Nigeria,Country/Area,false,2015,1359519,722576,636943
+566,Nigeria,Country/Area,false,2020,1768444,947270,821174
+566,Nigeria,Country/Area,false,2024,2094265,1099316,994949
+654,Saint Helena,Country/Area,false,1990,152,81,71
+654,Saint Helena,Country/Area,false,1995,157,82,75
+654,Saint Helena,Country/Area,false,2000,262,142,120
+654,Saint Helena,Country/Area,false,2005,267,144,123
+654,Saint Helena,Country/Area,false,2010,396,216,180
+654,Saint Helena,Country/Area,false,2015,428,234,194
+654,Saint Helena,Country/Area,false,2020,506,278,228
+654,Saint Helena,Country/Area,false,2024,591,325,266
+686,Senegal,Country/Area,false,1990,325275,192346,132929
+686,Senegal,Country/Area,false,1995,318928,188691,130237
+686,Senegal,Country/Area,false,2000,366397,219614,146783
+686,Senegal,Country/Area,false,2005,425788,261862,163926
+686,Senegal,Country/Area,false,2010,498417,314100,184317
+686,Senegal,Country/Area,false,2015,558252,349570,208682
+686,Senegal,Country/Area,false,2020,665735,421431,244304
+686,Senegal,Country/Area,false,2024,741357,468015,273342
+694,Sierra Leone,Country/Area,false,1990,42497,21156,21341
+694,Sierra Leone,Country/Area,false,1995,423611,211090,212521
+694,Sierra Leone,Country/Area,false,2000,459995,227287,232708
+694,Sierra Leone,Country/Area,false,2005,89467,43293,46174
+694,Sierra Leone,Country/Area,false,2010,57946,29335,28611
+694,Sierra Leone,Country/Area,false,2015,59400,31509,27891
+694,Sierra Leone,Country/Area,false,2020,64980,35086,29894
+694,Sierra Leone,Country/Area,false,2024,63631,34164,29467
+768,Togo,Country/Area,false,1990,184145,90161,93984
+768,Togo,Country/Area,false,1995,294188,140581,153607
+768,Togo,Country/Area,false,2000,253143,123260,129883
+768,Togo,Country/Area,false,2005,391527,191834,199693
+768,Togo,Country/Area,false,2010,407152,205921,201231
+768,Togo,Country/Area,false,2015,489237,245952,243285
+768,Togo,Country/Area,false,2020,539877,271578,268299
+768,Togo,Country/Area,false,2024,584790,293915,290875
+935,Asia,Geographic region,true,1990,54241367,28946687,25294680
+935,Asia,Geographic region,true,1995,56353308,30148311,26204997
+935,Asia,Geographic region,true,2000,62981200,33520661,29460539
+935,Asia,Geographic region,true,2005,69883491,37414384,32469107
+935,Asia,Geographic region,true,2010,85297992,46172992,39125000
+935,Asia,Geographic region,true,2015,101186906,56024905,45162001
+935,Asia,Geographic region,true,2020,111143556,61626282,49517274
+935,Asia,Geographic region,true,2024,120797915,66922565,53875350
+5500,Central Asia,Subregion,true,1990,6080895,2936899,3143996
+5500,Central Asia,Subregion,true,1995,6395294,3120892,3274402
+5500,Central Asia,Subregion,true,2000,6674793,3261027,3413766
+5500,Central Asia,Subregion,true,2005,7167297,3503671,3663626
+5500,Central Asia,Subregion,true,2010,7438419,3630674,3807745
+5500,Central Asia,Subregion,true,2015,6905656,3369113,3536543
+5500,Central Asia,Subregion,true,2020,6609180,3210416,3398764
+5500,Central Asia,Subregion,true,2024,6331890,3050692,3281198
+398,Kazakhstan,Country/Area,false,1990,3178221,1525843,1652378
+398,Kazakhstan,Country/Area,false,1995,3270367,1558885,1711482
+398,Kazakhstan,Country/Area,false,2000,3407178,1610492,1796686
+398,Kazakhstan,Country/Area,false,2005,3648310,1712762,1935548
+398,Kazakhstan,Country/Area,false,2010,3753542,1750703,2002839
+398,Kazakhstan,Country/Area,false,2015,3348874,1559343,1789531
+398,Kazakhstan,Country/Area,false,2020,3029566,1409179,1620387
+398,Kazakhstan,Country/Area,false,2024,2796572,1297366,1499206
+417,Kyrgyzstan,Country/Area,false,1990,606963,290192,316771
+417,Kyrgyzstan,Country/Area,false,1995,600786,288434,312352
+417,Kyrgyzstan,Country/Area,false,2000,590619,284666,305953
+417,Kyrgyzstan,Country/Area,false,2005,663215,320173,343042
+417,Kyrgyzstan,Country/Area,false,2010,713989,343258,370731
+417,Kyrgyzstan,Country/Area,false,2015,641517,304238,337279
+417,Kyrgyzstan,Country/Area,false,2020,584710,268826,315884
+417,Kyrgyzstan,Country/Area,false,2024,540573,243005,297568
+762,Tajikistan,Country/Area,false,1990,552860,272764,280096
+762,Tajikistan,Country/Area,false,1995,566001,295604,270397
+762,Tajikistan,Country/Area,false,2000,542408,300706,241702
+762,Tajikistan,Country/Area,false,2005,574337,323178,251159
+762,Tajikistan,Country/Area,false,2010,555214,322107,233107
+762,Tajikistan,Country/Area,false,2015,536498,309323,227175
+762,Tajikistan,Country/Area,false,2020,517979,298494,219485
+762,Tajikistan,Country/Area,false,2024,514478,295358,219120
+795,Turkmenistan,Country/Area,false,1990,293445,155442,138003
+795,Turkmenistan,Country/Area,false,1995,303119,166534,136585
+795,Turkmenistan,Country/Area,false,2000,320900,154188,166712
+795,Turkmenistan,Country/Area,false,2005,335113,138911,196202
+795,Turkmenistan,Country/Area,false,2010,342391,124378,218013
+795,Turkmenistan,Country/Area,false,2015,317031,109766,207265
+795,Turkmenistan,Country/Area,false,2020,384184,148058,236126
+795,Turkmenistan,Country/Area,false,2024,365787,131193,234594
+860,Uzbekistan,Country/Area,false,1990,1449406,692658,756748
+860,Uzbekistan,Country/Area,false,1995,1655021,811435,843586
+860,Uzbekistan,Country/Area,false,2000,1813688,910975,902713
+860,Uzbekistan,Country/Area,false,2005,1946322,1008647,937675
+860,Uzbekistan,Country/Area,false,2010,2073283,1090228,983055
+860,Uzbekistan,Country/Area,false,2015,2061736,1086443,975293
+860,Uzbekistan,Country/Area,false,2020,2092741,1085859,1006882
+860,Uzbekistan,Country/Area,false,2024,2114480,1083770,1030710
+906,Eastern Asia,Subregion,true,1990,7580664,3830247,3750417
+906,Eastern Asia,Subregion,true,1995,8705066,4328427,4376639
+906,Eastern Asia,Subregion,true,2000,10033956,4794609,5239347
+906,Eastern Asia,Subregion,true,2005,11485152,5387894,6097258
+906,Eastern Asia,Subregion,true,2010,13738877,6270470,7468407
+906,Eastern Asia,Subregion,true,2015,15593781,7030019,8563762
+906,Eastern Asia,Subregion,true,2020,16436131,7318331,9117800
+906,Eastern Asia,Subregion,true,2024,17184244,7591740,9592504
+156,China,Country/Area,false,1990,3990935,2100511,1890424
+156,China,Country/Area,false,1995,4676354,2392723,2283631
+156,China,Country/Area,false,2000,5668480,2747670,2920810
+156,China,Country/Area,false,2005,6892920,3208449,3684471
+156,China,Country/Area,false,2010,8773150,3934772,4838378
+156,China,Country/Area,false,2015,10357962,4597568,5760394
+156,China,Country/Area,false,2020,11169868,4886411,6283457
+156,China,Country/Area,false,2024,11701619,5090523,6611096
+344,"China, Hong Kong SAR",Country/Area,false,1990,569282,307834,261448
+344,"China, Hong Kong SAR",Country/Area,false,1995,682700,371735,310965
+344,"China, Hong Kong SAR",Country/Area,false,2000,818107,426196,391911
+344,"China, Hong Kong SAR",Country/Area,false,2005,849440,441702,407738
+344,"China, Hong Kong SAR",Country/Area,false,2010,903793,464441,439352
+344,"China, Hong Kong SAR",Country/Area,false,2015,1031087,530514,500573
+344,"China, Hong Kong SAR",Country/Area,false,2020,1146271,576697,569574
+344,"China, Hong Kong SAR",Country/Area,false,2024,1240250,607947,632303
+446,"China, Macao SAR",Country/Area,false,1990,73961,38675,35286
+446,"China, Macao SAR",Country/Area,false,1995,79787,41320,38467
+446,"China, Macao SAR",Country/Area,false,2000,86316,44145,42171
+446,"China, Macao SAR",Country/Area,false,2005,93169,45436,47733
+446,"China, Macao SAR",Country/Area,false,2010,101050,47416,53634
+446,"China, Macao SAR",Country/Area,false,2015,116399,53808,62591
+446,"China, Macao SAR",Country/Area,false,2020,139129,62853,76276
+446,"China, Macao SAR",Country/Area,false,2024,149247,66473,82774
+158,"China, Taiwan Province of China",Country/Area,false,1990,388755,195387,193368
+158,"China, Taiwan Province of China",Country/Area,false,1995,429257,213606,215651
+158,"China, Taiwan Province of China",Country/Area,false,2000,593675,289892,303783
+158,"China, Taiwan Province of China",Country/Area,false,2005,645094,318109,326985
+158,"China, Taiwan Province of China",Country/Area,false,2010,723110,360759,362351
+158,"China, Taiwan Province of China",Country/Area,false,2015,801098,372637,428461
+158,"China, Taiwan Province of China",Country/Area,false,2020,810609,381441,429168
+158,"China, Taiwan Province of China",Country/Area,false,2024,832507,384719,447788
+408,Dem. People's Republic of Korea,Country/Area,false,1990,31450,16375,15075
+408,Dem. People's Republic of Korea,Country/Area,false,1995,33120,17671,15449
+408,Dem. People's Republic of Korea,Country/Area,false,2000,34814,19055,15759
+408,Dem. People's Republic of Korea,Country/Area,false,2005,39887,22982,16905
+408,Dem. People's Republic of Korea,Country/Area,false,2010,49563,29245,20318
+408,Dem. People's Republic of Korea,Country/Area,false,2015,56701,31617,25084
+408,Dem. People's Republic of Korea,Country/Area,false,2020,50879,27453,23426
+408,Dem. People's Republic of Korea,Country/Area,false,2024,46379,24036,22343
+392,Japan,Country/Area,false,1990,710783,316948,393835
+392,Japan,Country/Area,false,1995,911486,414478,497008
+392,Japan,Country/Area,false,2000,846780,354996,491784
+392,Japan,Country/Area,false,2005,864518,384377,480141
+392,Japan,Country/Area,false,2010,909212,408522,500690
+392,Japan,Country/Area,false,2015,943736,412995,530741
+392,Japan,Country/Area,false,2020,926826,401891,524935
+392,Japan,Country/Area,false,2024,1008173,435227,572946
+496,Mongolia,Country/Area,false,1990,71033,32211,38822
+496,Mongolia,Country/Area,false,1995,79613,36150,43463
+496,Mongolia,Country/Area,false,2000,88244,41030,47214
+496,Mongolia,Country/Area,false,2005,98174,48872,49302
+496,Mongolia,Country/Area,false,2010,114217,56259,57958
+496,Mongolia,Country/Area,false,2015,124542,60488,64054
+496,Mongolia,Country/Area,false,2020,153554,72902,80652
+496,Mongolia,Country/Area,false,2024,175596,83492,92104
+410,Republic of Korea,Country/Area,false,1990,1744465,822306,922159
+410,Republic of Korea,Country/Area,false,1995,1812749,840744,972005
+410,Republic of Korea,Country/Area,false,2000,1897540,871625,1025915
+410,Republic of Korea,Country/Area,false,2005,2001950,917967,1083983
+410,Republic of Korea,Country/Area,false,2010,2164782,969056,1195726
+410,Republic of Korea,Country/Area,false,2015,2162256,970392,1191864
+410,Republic of Korea,Country/Area,false,2020,2038995,908683,1130312
+410,Republic of Korea,Country/Area,false,2024,2030473,899323,1131150
+5501,Southern Asia,Subregion,true,1990,24262062,13925487,10336575
+5501,Southern Asia,Subregion,true,1995,21535336,12600369,8934967
+5501,Southern Asia,Subregion,true,2000,23333766,13768384,9565382
+5501,Southern Asia,Subregion,true,2005,25278283,15363795,9914488
+5501,Southern Asia,Subregion,true,2010,31962340,19915799,12046541
+5501,Southern Asia,Subregion,true,2015,39106237,25371446,13734791
+5501,Southern Asia,Subregion,true,2020,41985779,27052908,14932871
+5501,Southern Asia,Subregion,true,2024,47616527,30209432,17407095
+4,Afghanistan,Country/Area,false,1990,7477104,3996396,3480708
+4,Afghanistan,Country/Area,false,1995,4107724,2219482,1888242
+4,Afghanistan,Country/Area,false,2000,4544516,2473907,2070609
+4,Afghanistan,Country/Area,false,2005,3902699,2133214,1769485
+4,Afghanistan,Country/Area,false,2010,5074825,2723283,2351542
+4,Afghanistan,Country/Area,false,2015,5181002,2752022,2428980
+4,Afghanistan,Country/Area,false,2020,5729887,3130826,2599061
+4,Afghanistan,Country/Area,false,2024,7528994,3923474,3605520
+50,Bangladesh,Country/Area,false,1990,5076540,2980814,2095726
+50,Bangladesh,Country/Area,false,1995,5266258,3135984,2130274
+50,Bangladesh,Country/Area,false,2000,5287858,3196721,2091137
+50,Bangladesh,Country/Area,false,2005,5198991,3236607,1962384
+50,Bangladesh,Country/Area,false,2010,6221642,4212202,2009440
+50,Bangladesh,Country/Area,false,2015,7883873,5708272,2175601
+50,Bangladesh,Country/Area,false,2020,8085347,5852208,2233139
+50,Bangladesh,Country/Area,false,2024,8706947,6320327,2386620
+64,Bhutan,Country/Area,false,1990,27169,13151,14018
+64,Bhutan,Country/Area,false,1995,117210,59426,57784
+64,Bhutan,Country/Area,false,2000,119788,61179,58609
+64,Bhutan,Country/Area,false,2005,117140,59720,57420
+64,Bhutan,Country/Area,false,2010,88335,45101,43234
+64,Bhutan,Country/Area,false,2015,47807,24289,23518
+64,Bhutan,Country/Area,false,2020,52339,26150,26189
+64,Bhutan,Country/Area,false,2024,66145,32563,33582
+356,India,Country/Area,false,1990,6575416,4004549,2570867
+356,India,Country/Area,false,1995,6900228,4158802,2741426
+356,India,Country/Area,false,2000,7778792,4712538,3066254
+356,India,Country/Area,false,2005,9500673,5953539,3547134
+356,India,Country/Area,false,2010,12350515,7841482,4509033
+356,India,Country/Area,false,2015,15277263,9978198,5299065
+356,India,Country/Area,false,2020,16532761,10671617,5861144
+356,India,Country/Area,false,2024,18533845,11902243,6631602
+364,Iran (Islamic Republic of),Country/Area,false,1990,604892,339165,265727
+364,Iran (Islamic Republic of),Country/Area,false,1995,701961,401531,300430
+364,Iran (Islamic Republic of),Country/Area,false,2000,835113,464817,370296
+364,Iran (Islamic Republic of),Country/Area,false,2005,875530,471613,403917
+364,Iran (Islamic Republic of),Country/Area,false,2010,1028854,555088,473766
+364,Iran (Islamic Republic of),Country/Area,false,2015,1163612,621002,542610
+364,Iran (Islamic Republic of),Country/Area,false,2020,1442650,764231,678419
+364,Iran (Islamic Republic of),Country/Area,false,2024,1733468,905367,828101
+462,Maldives,Country/Area,false,1990,1685,1318,367
+462,Maldives,Country/Area,false,1995,1092,746,346
+462,Maldives,Country/Area,false,2000,824,475,349
+462,Maldives,Country/Area,false,2005,1432,637,795
+462,Maldives,Country/Area,false,2010,2624,1185,1439
+462,Maldives,Country/Area,false,2015,2694,1135,1559
+462,Maldives,Country/Area,false,2020,2703,1125,1578
+462,Maldives,Country/Area,false,2024,2773,1138,1635
+524,Nepal,Country/Area,false,1990,523915,235317,288598
+524,Nepal,Country/Area,false,1995,602711,282278,320433
+524,Nepal,Country/Area,false,2000,707896,348076,359820
+524,Nepal,Country/Area,false,2005,1056250,557147,499103
+524,Nepal,Country/Area,false,2010,1402556,719117,683439
+524,Nepal,Country/Area,false,2015,2112726,1243645,869081
+524,Nepal,Country/Area,false,2020,2357848,1346477,1011371
+524,Nepal,Country/Area,false,2024,2637195,1463054,1174141
+586,Pakistan,Country/Area,false,1990,3131865,1942105,1189760
+586,Pakistan,Country/Area,false,1995,3116501,1976226,1140275
+586,Pakistan,Country/Area,false,2000,3272459,2098987,1173472
+586,Pakistan,Country/Area,false,2005,3715061,2467583,1247478
+586,Pakistan,Country/Area,false,2010,4684523,3226858,1457665
+586,Pakistan,Country/Area,false,2015,6190815,4370157,1820658
+586,Pakistan,Country/Area,false,2020,6372467,4492217,1880250
+586,Pakistan,Country/Area,false,2024,6915057,4861804,2053253
+144,Sri Lanka,Country/Area,false,1990,843476,412672,430804
+144,Sri Lanka,Country/Area,false,1995,721651,365894,355757
+144,Sri Lanka,Country/Area,false,2000,786520,411684,374836
+144,Sri Lanka,Country/Area,false,2005,910507,483735,426772
+144,Sri Lanka,Country/Area,false,2010,1108466,591483,516983
+144,Sri Lanka,Country/Area,false,2015,1246445,672726,573719
+144,Sri Lanka,Country/Area,false,2020,1409777,768057,641720
+144,Sri Lanka,Country/Area,false,2024,1492103,799462,692641
+920,South-Eastern Asia,Subregion,true,1990,6884845,3239590,3645255
+920,South-Eastern Asia,Subregion,true,1995,8557750,4044682,4513068
+920,South-Eastern Asia,Subregion,true,2000,10788055,4966957,5821098
+920,South-Eastern Asia,Subregion,true,2005,12830697,5850599,6980098
+920,South-Eastern Asia,Subregion,true,2010,16314789,7570103,8744686
+920,South-Eastern Asia,Subregion,true,2015,18969075,8738917,10230158
+920,South-Eastern Asia,Subregion,true,2020,21787389,10607839,11179550
+920,South-Eastern Asia,Subregion,true,2024,24224991,12085294,12139697
+96,Brunei Darussalam,Country/Area,false,1990,31408,16121,15287
+96,Brunei Darussalam,Country/Area,false,1995,44425,22479,21946
+96,Brunei Darussalam,Country/Area,false,2000,45229,22571,22658
+96,Brunei Darussalam,Country/Area,false,2005,45524,22122,23402
+96,Brunei Darussalam,Country/Area,false,2010,45555,21119,24436
+96,Brunei Darussalam,Country/Area,false,2015,45924,20536,25388
+96,Brunei Darussalam,Country/Area,false,2020,46349,20082,26267
+96,Brunei Darussalam,Country/Area,false,2024,46552,19385,27167
+116,Cambodia,Country/Area,false,1990,261096,127705,133391
+116,Cambodia,Country/Area,false,1995,282803,151494,131309
+116,Cambodia,Country/Area,false,2000,316497,151426,165071
+116,Cambodia,Country/Area,false,2005,455076,227773,227303
+116,Cambodia,Country/Area,false,2010,613439,312178,301261
+116,Cambodia,Country/Area,false,2015,674059,345528,328531
+116,Cambodia,Country/Area,false,2020,726096,368537,357559
+116,Cambodia,Country/Area,false,2024,778793,389749,389044
+360,Indonesia,Country/Area,false,1990,1309876,613200,696676
+360,Indonesia,Country/Area,false,1995,1664243,796479,867764
+360,Indonesia,Country/Area,false,2000,2128328,982133,1146195
+360,Indonesia,Country/Area,false,2005,2406449,1073759,1332690
+360,Indonesia,Country/Area,false,2010,3031600,1399566,1632034
+360,Indonesia,Country/Area,false,2015,3269321,1409532,1859789
+360,Indonesia,Country/Area,false,2020,3446736,1831358,1615378
+360,Indonesia,Country/Area,false,2024,3745148,2283253,1461895
+418,Lao People's Democratic Republic,Country/Area,false,1990,311756,158044,153712
+418,Lao People's Democratic Republic,Country/Area,false,1995,359736,177521,182215
+418,Lao People's Democratic Republic,Country/Area,false,2000,363370,185065,178305
+418,Lao People's Democratic Republic,Country/Area,false,2005,471052,225491,245561
+418,Lao People's Democratic Republic,Country/Area,false,2010,563709,265081,298628
+418,Lao People's Democratic Republic,Country/Area,false,2015,598860,279524,319336
+418,Lao People's Democratic Republic,Country/Area,false,2020,609093,259389,349704
+418,Lao People's Democratic Republic,Country/Area,false,2024,660258,275539,384719
+458,Malaysia,Country/Area,false,1990,663690,316672,347018
+458,Malaysia,Country/Area,false,1995,891900,418221,473679
+458,Malaysia,Country/Area,false,2000,1165408,536895,628513
+458,Malaysia,Country/Area,false,2005,1283218,591854,691364
+458,Malaysia,Country/Area,false,2010,1647051,753664,893387
+458,Malaysia,Country/Area,false,2015,1916776,871717,1045059
+458,Malaysia,Country/Area,false,2020,2118942,924095,1194847
+458,Malaysia,Country/Area,false,2024,2433875,1055345,1378530
+104,Myanmar,Country/Area,false,1990,529164,266768,262396
+104,Myanmar,Country/Area,false,1995,530678,264812,265866
+104,Myanmar,Country/Area,false,2000,671239,341710,329529
+104,Myanmar,Country/Area,false,2005,1254165,686102,568063
+104,Myanmar,Country/Area,false,2010,2129897,1174850,955047
+104,Myanmar,Country/Area,false,2015,2517411,1391202,1126209
+104,Myanmar,Country/Area,false,2020,3611603,2220905,1390698
+104,Myanmar,Country/Area,false,2024,4320462,2666745,1653717
+608,Philippines,Country/Area,false,1990,2167140,937544,1229596
+608,Philippines,Country/Area,false,1995,2736078,1188159,1547919
+608,Philippines,Country/Area,false,2000,3310102,1354484,1955618
+608,Philippines,Country/Area,false,2005,3925727,1630828,2294899
+608,Philippines,Country/Area,false,2010,4941994,2088768,2853226
+608,Philippines,Country/Area,false,2015,6000348,2583926,3416422
+608,Philippines,Country/Area,false,2020,6461086,2777319,3683767
+608,Philippines,Country/Area,false,2024,6988383,3009594,3978789
+702,Singapore,Country/Area,false,1990,156619,72448,84171
+702,Singapore,Country/Area,false,1995,170806,80408,90398
+702,Singapore,Country/Area,false,2000,186401,88836,97565
+702,Singapore,Country/Area,false,2005,206277,98780,107497
+702,Singapore,Country/Area,false,2010,231411,111468,119943
+702,Singapore,Country/Area,false,2015,254347,123953,130394
+702,Singapore,Country/Area,false,2020,264487,126644,137843
+702,Singapore,Country/Area,false,2024,269613,130863,138750
+764,Thailand,Country/Area,false,1990,298071,129168,168903
+764,Thailand,Country/Area,false,1995,479776,234642,245134
+764,Thailand,Country/Area,false,2000,607699,295515,312184
+764,Thailand,Country/Area,false,2005,648137,290925,357212
+764,Thailand,Country/Area,false,2010,724614,296078,428536
+764,Thailand,Country/Area,false,2015,907298,363375,543923
+764,Thailand,Country/Area,false,2020,1075834,411560,664274
+764,Thailand,Country/Area,false,2024,1178757,437458,741299
+626,Timor-Leste,Country/Area,false,1990,27505,14391,13114
+626,Timor-Leste,Country/Area,false,1995,35137,18358,16779
+626,Timor-Leste,Country/Area,false,2000,188495,116024,72471
+626,Timor-Leste,Country/Area,false,2005,43229,22413,20816
+626,Timor-Leste,Country/Area,false,2010,45740,23832,21908
+626,Timor-Leste,Country/Area,false,2015,64935,34102,30833
+626,Timor-Leste,Country/Area,false,2020,96759,51066,45693
+626,Timor-Leste,Country/Area,false,2024,109613,58025,51588
+704,Viet Nam,Country/Area,false,1990,1128520,587529,540991
+704,Viet Nam,Country/Area,false,1995,1362168,692109,670059
+704,Viet Nam,Country/Area,false,2000,1805287,892298,912989
+704,Viet Nam,Country/Area,false,2005,2091843,980552,1111291
+704,Viet Nam,Country/Area,false,2010,2339779,1123499,1216280
+704,Viet Nam,Country/Area,false,2015,2719796,1315522,1404274
+704,Viet Nam,Country/Area,false,2020,3330404,1616884,1713520
+704,Viet Nam,Country/Area,false,2024,3693537,1759338,1934199
+922,Western Asia,Subregion,true,1990,9432901,5014464,4418437
+922,Western Asia,Subregion,true,1995,11159862,6053941,5105921
+922,Western Asia,Subregion,true,2000,12150630,6729684,5420946
+922,Western Asia,Subregion,true,2005,13122062,7308425,5813637
+922,Western Asia,Subregion,true,2010,15843567,8785946,7057621
+922,Western Asia,Subregion,true,2015,20612157,11515410,9096747
+922,Western Asia,Subregion,true,2020,24325077,13436788,10888289
+922,Western Asia,Subregion,true,2024,25440263,13985407,11454856
+51,Armenia,Country/Area,false,1990,813557,402216,411341
+51,Armenia,Country/Area,false,1995,990938,519445,471493
+51,Armenia,Country/Area,false,2000,950779,523578,427201
+51,Armenia,Country/Area,false,2005,787489,434840,352649
+51,Armenia,Country/Area,false,2010,799328,436156,363172
+51,Armenia,Country/Area,false,2015,741708,401277,340431
+51,Armenia,Country/Area,false,2020,685545,368317,317228
+51,Armenia,Country/Area,false,2024,637604,340010,297594
+31,Azerbaijan,Country/Area,false,1990,1334492,646058,688434
+31,Azerbaijan,Country/Area,false,1995,1517896,768892,749004
+31,Azerbaijan,Country/Area,false,2000,1466589,783526,683063
+31,Azerbaijan,Country/Area,false,2005,1350981,717839,633142
+31,Azerbaijan,Country/Area,false,2010,1050055,566409,483646
+31,Azerbaijan,Country/Area,false,2015,860748,460914,399834
+31,Azerbaijan,Country/Area,false,2020,790122,412016,378106
+31,Azerbaijan,Country/Area,false,2024,810116,406051,404065
+48,Bahrain,Country/Area,false,1990,11251,5321,5930
+48,Bahrain,Country/Area,false,1995,21614,11013,10601
+48,Bahrain,Country/Area,false,2000,32137,16768,15369
+48,Bahrain,Country/Area,false,2005,36803,19379,17424
+48,Bahrain,Country/Area,false,2010,42283,22309,19974
+48,Bahrain,Country/Area,false,2015,45263,23745,21518
+48,Bahrain,Country/Area,false,2020,45356,16888,28468
+48,Bahrain,Country/Area,false,2024,57160,20643,36517
+196,Cyprus,Country/Area,false,1990,87065,45269,41796
+196,Cyprus,Country/Area,false,1995,74433,37268,37165
+196,Cyprus,Country/Area,false,2000,63149,29763,33386
+196,Cyprus,Country/Area,false,2005,65886,31312,34574
+196,Cyprus,Country/Area,false,2010,68736,32755,35981
+196,Cyprus,Country/Area,false,2015,70451,33213,37238
+196,Cyprus,Country/Area,false,2020,75728,36259,39469
+196,Cyprus,Country/Area,false,2024,80760,38564,42196
+268,Georgia,Country/Area,false,1990,1057640,508552,549088
+268,Georgia,Country/Area,false,1995,1031233,516068,515165
+268,Georgia,Country/Area,false,2000,979681,510639,469042
+268,Georgia,Country/Area,false,2005,879847,451057,428790
+268,Georgia,Country/Area,false,2010,780487,389622,390865
+268,Georgia,Country/Area,false,2015,637894,307938,329956
+268,Georgia,Country/Area,false,2020,545396,261449,283947
+268,Georgia,Country/Area,false,2024,496486,226922,269564
+368,Iraq,Country/Area,false,1990,598492,319667,278825
+368,Iraq,Country/Area,false,1995,647345,352337,295008
+368,Iraq,Country/Area,false,2000,825369,467436,357933
+368,Iraq,Country/Area,false,2005,1202149,662302,539847
+368,Iraq,Country/Area,false,2010,2697913,1436565,1261348
+368,Iraq,Country/Area,false,2015,1652951,907500,745451
+368,Iraq,Country/Area,false,2020,2282773,1235184,1047589
+368,Iraq,Country/Area,false,2024,2313028,1228925,1084103
+376,Israel,Country/Area,false,1990,263368,128272,135096
+376,Israel,Country/Area,false,1995,321435,155966,165469
+376,Israel,Country/Area,false,2000,290092,146264,143828
+376,Israel,Country/Area,false,2005,297140,151902,145238
+376,Israel,Country/Area,false,2010,300419,158740,141679
+376,Israel,Country/Area,false,2015,301155,157132,144023
+376,Israel,Country/Area,false,2020,312533,167865,144668
+376,Israel,Country/Area,false,2024,324804,175015,149789
+400,Jordan,Country/Area,false,1990,265920,144355,121565
+400,Jordan,Country/Area,false,1995,292015,160585,131430
+400,Jordan,Country/Area,false,2000,324675,177830,146845
+400,Jordan,Country/Area,false,2005,384315,218701,165614
+400,Jordan,Country/Area,false,2010,486197,276506,209691
+400,Jordan,Country/Area,false,2015,582220,333518,248702
+400,Jordan,Country/Area,false,2020,609679,347444,262235
+400,Jordan,Country/Area,false,2024,659204,375794,283410
+414,Kuwait,Country/Area,false,1990,64245,36155,28090
+414,Kuwait,Country/Area,false,1995,70228,41411,28817
+414,Kuwait,Country/Area,false,2000,79931,48871,31060
+414,Kuwait,Country/Area,false,2005,87761,54351,33410
+414,Kuwait,Country/Area,false,2010,117370,71709,45661
+414,Kuwait,Country/Area,false,2015,134398,82118,52280
+414,Kuwait,Country/Area,false,2020,149927,91736,58191
+414,Kuwait,Country/Area,false,2024,167850,102253,65597
+422,Lebanon,Country/Area,false,1990,408352,233406,174946
+422,Lebanon,Country/Area,false,1995,415740,238070,177670
+422,Lebanon,Country/Area,false,2000,467495,262375,205120
+422,Lebanon,Country/Area,false,2005,493327,277612,215715
+422,Lebanon,Country/Area,false,2010,550096,312561,237535
+422,Lebanon,Country/Area,false,2015,594974,335923,259051
+422,Lebanon,Country/Area,false,2020,631071,352494,278577
+422,Lebanon,Country/Area,false,2024,681720,380375,301345
+512,Oman,Country/Area,false,1990,10920,5554,5366
+512,Oman,Country/Area,false,1995,10800,5565,5235
+512,Oman,Country/Area,false,2000,10898,5707,5191
+512,Oman,Country/Area,false,2005,13313,6948,6365
+512,Oman,Country/Area,false,2010,14009,7367,6642
+512,Oman,Country/Area,false,2015,15667,8058,7609
+512,Oman,Country/Area,false,2020,16877,9017,7860
+512,Oman,Country/Area,false,2024,17095,8982,8113
+634,Qatar,Country/Area,false,1990,11435,5690,5745
+634,Qatar,Country/Area,false,1995,11463,5764,5699
+634,Qatar,Country/Area,false,2000,11605,5891,5714
+634,Qatar,Country/Area,false,2005,13249,6698,6551
+634,Qatar,Country/Area,false,2010,15397,7655,7742
+634,Qatar,Country/Area,false,2015,16605,8009,8596
+634,Qatar,Country/Area,false,2020,18513,9098,9415
+634,Qatar,Country/Area,false,2024,19821,9535,10286
+682,Saudi Arabia,Country/Area,false,1990,73557,41160,32397
+682,Saudi Arabia,Country/Area,false,1995,91112,53422,37690
+682,Saudi Arabia,Country/Area,false,2000,113266,68860,44406
+682,Saudi Arabia,Country/Area,false,2005,110937,68265,42672
+682,Saudi Arabia,Country/Area,false,2010,143733,86998,56735
+682,Saudi Arabia,Country/Area,false,2015,159958,94483,65475
+682,Saudi Arabia,Country/Area,false,2020,215551,125456,90095
+682,Saudi Arabia,Country/Area,false,2024,236699,136151,100548
+275,State of Palestine,Country/Area,false,1990,1824634,1001851,822783
+275,State of Palestine,Country/Area,false,1995,2368382,1309047,1059335
+275,State of Palestine,Country/Area,false,2000,2851675,1595715,1255960
+275,State of Palestine,Country/Area,false,2005,3445320,1954652,1490668
+275,State of Palestine,Country/Area,false,2010,3493678,1958886,1534792
+275,State of Palestine,Country/Area,false,2015,3797793,2049705,1748088
+275,State of Palestine,Country/Area,false,2020,4072904,2197535,1875369
+275,State of Palestine,Country/Area,false,2024,4233248,2285935,1947313
+760,Syrian Arab Republic,Country/Area,false,1990,296211,171933,124278
+760,Syrian Arab Republic,Country/Area,false,1995,342460,199685,142775
+760,Syrian Arab Republic,Country/Area,false,2000,382108,222235,159873
+760,Syrian Arab Republic,Country/Area,false,2005,547473,314496,232977
+760,Syrian Arab Republic,Country/Area,false,2010,1265925,683696,582229
+760,Syrian Arab Republic,Country/Area,false,2015,5981460,3254762,2726698
+760,Syrian Arab Republic,Country/Area,false,2020,8652202,4639031,4013171
+760,Syrian Arab Republic,Country/Area,false,2024,8927523,4740828,4186695
+792,Türkiye,Country/Area,false,1990,1862302,1016865,845437
+792,Türkiye,Country/Area,false,1995,2388133,1295059,1093074
+792,Türkiye,Country/Area,false,2000,2673854,1440354,1233500
+792,Türkiye,Country/Area,false,2005,2651430,1419289,1232141
+792,Türkiye,Country/Area,false,2010,2709646,1428267,1281379
+792,Türkiye,Country/Area,false,2015,2727575,1430658,1296917
+792,Türkiye,Country/Area,false,2020,2837815,1493893,1343922
+792,Türkiye,Country/Area,false,2024,3130337,1653934,1476403
+784,United Arab Emirates,Country/Area,false,1990,61137,32470,28667
+784,United Arab Emirates,Country/Area,false,1995,74060,41403,32657
+784,United Arab Emirates,Country/Area,false,2000,93827,54645,39182
+784,United Arab Emirates,Country/Area,false,2005,86261,46687,39574
+784,United Arab Emirates,Country/Area,false,2010,108381,56660,51721
+784,United Arab Emirates,Country/Area,false,2015,121499,62886,58613
+784,United Arab Emirates,Country/Area,false,2020,142981,73507,69474
+784,United Arab Emirates,Country/Area,false,2024,166074,84946,81128
+887,Yemen,Country/Area,false,1990,388323,269670,118653
+887,Yemen,Country/Area,false,1995,490575,342941,147634
+887,Yemen,Country/Area,false,2000,533500,369227,164273
+887,Yemen,Country/Area,false,2005,668381,472095,196286
+887,Yemen,Country/Area,false,2010,1199914,853085,346829
+887,Yemen,Country/Area,false,2015,2169838,1563571,606267
+887,Yemen,Country/Area,false,2020,2240104,1599599,640505
+887,Yemen,Country/Area,false,2024,2480734,1770544,710190
+908,Europe,Geographic region,true,1990,48816635,22611134,26205501
+908,Europe,Geographic region,true,1995,49011046,22589293,26421753
+908,Europe,Geographic region,true,2000,47036377,21658681,25377696
+908,Europe,Geographic region,true,2005,47859866,22184674,25675192
+908,Europe,Geographic region,true,2010,50482631,23410432,27072199
+908,Europe,Geographic region,true,2015,51758410,24131831,27626579
+908,Europe,Geographic region,true,2020,53490838,25182355,28308483
+908,Europe,Geographic region,true,2024,60981166,28408035,32573131
+923,Eastern Europe,Subregion,true,1990,25443190,11428231,14014959
+923,Eastern Europe,Subregion,true,1995,23709242,10558157,13151085
+923,Eastern Europe,Subregion,true,2000,22290370,9821895,12468475
+923,Eastern Europe,Subregion,true,2005,23114441,10145000,12969441
+923,Eastern Europe,Subregion,true,2010,24770817,10811770,13959047
+923,Eastern Europe,Subregion,true,2015,25213204,11004515,14208689
+923,Eastern Europe,Subregion,true,2020,26055890,11476435,14579455
+923,Eastern Europe,Subregion,true,2024,32478382,14108387,18369995
+112,Belarus,Country/Area,false,1990,1768067,809064,959003
+112,Belarus,Country/Area,false,1995,1680350,750100,930250
+112,Belarus,Country/Area,false,2000,1599048,694244,904804
+112,Belarus,Country/Area,false,2005,1462091,623549,838542
+112,Belarus,Country/Area,false,2010,1310899,544503,766396
+112,Belarus,Country/Area,false,2015,1079713,443259,636454
+112,Belarus,Country/Area,false,2020,919469,377969,541500
+112,Belarus,Country/Area,false,2024,790232,322775,467457
+100,Bulgaria,Country/Area,false,1990,597707,291195,306512
+100,Bulgaria,Country/Area,false,1995,661065,316525,344540
+100,Bulgaria,Country/Area,false,2000,707846,333356,374490
+100,Bulgaria,Country/Area,false,2005,808373,380771,427602
+100,Bulgaria,Country/Area,false,2010,926056,431636,494420
+100,Bulgaria,Country/Area,false,2015,1030383,475164,555219
+100,Bulgaria,Country/Area,false,2020,1178732,552119,626613
+100,Bulgaria,Country/Area,false,2024,1252234,587906,664328
+203,Czechia,Country/Area,false,1990,532885,228912,303973
+203,Czechia,Country/Area,false,1995,585124,248149,336975
+203,Czechia,Country/Area,false,2000,615436,258286,357150
+203,Czechia,Country/Area,false,2005,650527,271864,378663
+203,Czechia,Country/Area,false,2010,660378,275709,384669
+203,Czechia,Country/Area,false,2015,624517,262357,362160
+203,Czechia,Country/Area,false,2020,584341,242977,341364
+203,Czechia,Country/Area,false,2024,583214,241844,341370
+348,Hungary,Country/Area,false,1990,355019,188973,166046
+348,Hungary,Country/Area,false,1995,363574,202094,161480
+348,Hungary,Country/Area,false,2000,359746,192327,167419
+348,Hungary,Country/Area,false,2005,357651,181658,175993
+348,Hungary,Country/Area,false,2010,378410,181521,196889
+348,Hungary,Country/Area,false,2015,469269,238634,230635
+348,Hungary,Country/Area,false,2020,508918,251560,257358
+348,Hungary,Country/Area,false,2024,538794,254578,284216
+616,Poland,Country/Area,false,1990,2317607,1028400,1289207
+616,Poland,Country/Area,false,1995,2546193,1119311,1426882
+616,Poland,Country/Area,false,2000,2502866,1088739,1414127
+616,Poland,Country/Area,false,2005,2798776,1233639,1565137
+616,Poland,Country/Area,false,2010,3673715,1649559,2024156
+616,Poland,Country/Area,false,2015,4154666,1899544,2255122
+616,Poland,Country/Area,false,2020,4365879,2050156,2315723
+616,Poland,Country/Area,false,2024,4572613,2171567,2401046
+498,Republic of Moldova,Country/Area,false,1990,634901,295013,339888
+498,Republic of Moldova,Country/Area,false,1995,606003,291155,314848
+498,Republic of Moldova,Country/Area,false,2000,563893,281124,282769
+498,Republic of Moldova,Country/Area,false,2005,628876,303784,325092
+498,Republic of Moldova,Country/Area,false,2010,717352,331369,385983
+498,Republic of Moldova,Country/Area,false,2015,745934,333392,412542
+498,Republic of Moldova,Country/Area,false,2020,812653,361192,451461
+498,Republic of Moldova,Country/Area,false,2024,864257,384422,479835
+642,Romania,Country/Area,false,1990,957791,434923,522868
+642,Romania,Country/Area,false,1995,1142520,524439,618081
+642,Romania,Country/Area,false,2000,1226172,575506,650666
+642,Romania,Country/Area,false,2005,1960907,926459,1034448
+642,Romania,Country/Area,false,2010,2979844,1395454,1584390
+642,Romania,Country/Area,false,2015,3535273,1628749,1906524
+642,Romania,Country/Area,false,2020,4191022,1987377,2203645
+642,Romania,Country/Area,false,2024,4583819,2208844,2374975
+643,Russian Federation,Country/Area,false,1990,12427364,5316821,7110543
+643,Russian Federation,Country/Area,false,1995,10281407,4349033,5932374
+643,Russian Federation,Country/Area,false,2000,8879470,3691612,5187858
+643,Russian Federation,Country/Area,false,2005,8675250,3619576,5055674
+643,Russian Federation,Country/Area,false,2010,8545806,3556214,4989592
+643,Russian Federation,Country/Area,false,2015,8528582,3533517,4995065
+643,Russian Federation,Country/Area,false,2020,8747396,3605504,5141892
+643,Russian Federation,Country/Area,false,2024,9134094,3750867,5383227
+703,Slovakia,Country/Area,false,1990,322859,150193,172666
+703,Slovakia,Country/Area,false,1995,335476,154331,181145
+703,Slovakia,Country/Area,false,2000,352303,160485,191818
+703,Slovakia,Country/Area,false,2005,370695,169292,201403
+703,Slovakia,Country/Area,false,2010,399133,180823,218310
+703,Slovakia,Country/Area,false,2015,400856,180409,220447
+703,Slovakia,Country/Area,false,2020,394449,176656,217793
+703,Slovakia,Country/Area,false,2024,389909,172659,217250
+804,Ukraine,Country/Area,false,1990,5528990,2684737,2844253
+804,Ukraine,Country/Area,false,1995,5507530,2603020,2904510
+804,Ukraine,Country/Area,false,2000,5483590,2546216,2937374
+804,Ukraine,Country/Area,false,2005,5401295,2434408,2966887
+804,Ukraine,Country/Area,false,2010,5179224,2264982,2914242
+804,Ukraine,Country/Area,false,2015,4644011,2009490,2634521
+804,Ukraine,Country/Area,false,2020,4353031,1870925,2482106
+804,Ukraine,Country/Area,false,2024,9769216,4012925,5756291
+924,Northern Europe,Subregion,true,1990,6038511,2839588,3198923
+924,Northern Europe,Subregion,true,1995,6071127,2857112,3214015
+924,Northern Europe,Subregion,true,2000,5970733,2823243,3147490
+924,Northern Europe,Subregion,true,2005,6208956,2996768,3212188
+924,Northern Europe,Subregion,true,2010,6607639,3247147,3360492
+924,Northern Europe,Subregion,true,2015,6717848,3357931,3359917
+924,Northern Europe,Subregion,true,2020,6830070,3457263,3372807
+924,Northern Europe,Subregion,true,2024,6951612,3536965,3414647
+830,Channel Islands,Country/Area,false,1990,285,142,143
+830,Channel Islands,Country/Area,false,1995,279,144,135
+830,Channel Islands,Country/Area,false,2000,312,159,153
+830,Channel Islands,Country/Area,false,2005,306,158,148
+830,Channel Islands,Country/Area,false,2010,381,182,199
+830,Channel Islands,Country/Area,false,2015,297,140,157
+830,Channel Islands,Country/Area,false,2020,320,153,167
+830,Channel Islands,Country/Area,false,2024,351,165,186
+208,Denmark,Country/Area,false,1990,124563,65660,58903
+208,Denmark,Country/Area,false,1995,117007,60925,56082
+208,Denmark,Country/Area,false,2000,113952,59150,54802
+208,Denmark,Country/Area,false,2005,120534,63371,57163
+208,Denmark,Country/Area,false,2010,124567,66009,58558
+208,Denmark,Country/Area,false,2015,123297,64780,58517
+208,Denmark,Country/Area,false,2020,120852,63421,57431
+208,Denmark,Country/Area,false,2024,124665,65380,59285
+233,Estonia,Country/Area,false,1990,106726,50217,56509
+233,Estonia,Country/Area,false,1995,108115,50729,57386
+233,Estonia,Country/Area,false,2000,111603,52464,59139
+233,Estonia,Country/Area,false,2005,115845,53569,62276
+233,Estonia,Country/Area,false,2010,116903,53345,63558
+233,Estonia,Country/Area,false,2015,128194,59536,68658
+233,Estonia,Country/Area,false,2020,123628,58507,65121
+233,Estonia,Country/Area,false,2024,124216,59016,65200
+234,Faroe Islands,Country/Area,false,1990,7941,3132,4809
+234,Faroe Islands,Country/Area,false,1995,12021,5206,6815
+234,Faroe Islands,Country/Area,false,2000,11640,4911,6729
+234,Faroe Islands,Country/Area,false,2005,11018,4566,6452
+234,Faroe Islands,Country/Area,false,2010,12146,5102,7044
+234,Faroe Islands,Country/Area,false,2015,13041,5611,7430
+234,Faroe Islands,Country/Area,false,2020,12048,5188,6860
+234,Faroe Islands,Country/Area,false,2024,12282,5312,6970
+246,Finland,Country/Area,false,1990,266717,115755,150962
+246,Finland,Country/Area,false,1995,255507,108932,146575
+246,Finland,Country/Area,false,2000,247766,103498,144268
+246,Finland,Country/Area,false,2005,236417,97666,138751
+246,Finland,Country/Area,false,2010,221943,90405,131538
+246,Finland,Country/Area,false,2015,209216,84006,125210
+246,Finland,Country/Area,false,2020,195782,78292,117490
+246,Finland,Country/Area,false,2024,181834,71870,109964
+352,Iceland,Country/Area,false,1990,6586,3110,3476
+352,Iceland,Country/Area,false,1995,8745,4268,4477
+352,Iceland,Country/Area,false,2000,11709,5813,5896
+352,Iceland,Country/Area,false,2005,13497,6657,6840
+352,Iceland,Country/Area,false,2010,16404,8205,8199
+352,Iceland,Country/Area,false,2015,19596,9897,9699
+352,Iceland,Country/Area,false,2020,20887,10321,10566
+352,Iceland,Country/Area,false,2024,23326,11286,12040
+372,Ireland,Country/Area,false,1990,927001,423692,503309
+372,Ireland,Country/Area,false,1995,905239,412625,492614
+372,Ireland,Country/Area,false,2000,809826,366540,443286
+372,Ireland,Country/Area,false,2005,764001,347682,416319
+372,Ireland,Country/Area,false,2010,765462,361489,403973
+372,Ireland,Country/Area,false,2015,762324,378181,384143
+372,Ireland,Country/Area,false,2020,729636,382903,346733
+372,Ireland,Country/Area,false,2024,714405,389832,324573
+833,Isle of Man,Country/Area,false,1990,699,349,350
+833,Isle of Man,Country/Area,false,1995,724,367,357
+833,Isle of Man,Country/Area,false,2000,720,367,353
+833,Isle of Man,Country/Area,false,2005,769,402,367
+833,Isle of Man,Country/Area,false,2010,889,469,420
+833,Isle of Man,Country/Area,false,2015,838,466,372
+833,Isle of Man,Country/Area,false,2020,920,489,431
+833,Isle of Man,Country/Area,false,2024,908,497,411
+428,Latvia,Country/Area,false,1990,181952,86270,95682
+428,Latvia,Country/Area,false,1995,186182,87562,98620
+428,Latvia,Country/Area,false,2000,184708,86391,98317
+428,Latvia,Country/Area,false,2005,183414,84783,98631
+428,Latvia,Country/Area,false,2010,183282,82059,101223
+428,Latvia,Country/Area,false,2015,175523,78606,96917
+428,Latvia,Country/Area,false,2020,166868,75890,90978
+428,Latvia,Country/Area,false,2024,161014,73664,87350
+440,Lithuania,Country/Area,false,1990,343671,149324,194347
+440,Lithuania,Country/Area,false,1995,313225,136707,176518
+440,Lithuania,Country/Area,false,2000,287335,125661,161674
+440,Lithuania,Country/Area,false,2005,278878,121464,157414
+440,Lithuania,Country/Area,false,2010,354264,155727,198537
+440,Lithuania,Country/Area,false,2015,409441,184982,224459
+440,Lithuania,Country/Area,false,2020,437638,203392,234246
+440,Lithuania,Country/Area,false,2024,459268,218755,240513
+578,Norway,Country/Area,false,1990,88450,37935,50515
+578,Norway,Country/Area,false,1995,84525,37001,47524
+578,Norway,Country/Area,false,2000,87049,38292,48757
+578,Norway,Country/Area,false,2005,94553,42625,51928
+578,Norway,Country/Area,false,2010,98853,44954,53899
+578,Norway,Country/Area,false,2015,101769,46589,55180
+578,Norway,Country/Area,false,2020,110143,48317,61826
+578,Norway,Country/Area,false,2024,120891,53043,67848
+752,Sweden,Country/Area,false,1990,114669,52701,61968
+752,Sweden,Country/Area,false,1995,121543,56317,65226
+752,Sweden,Country/Area,false,2000,139034,65595,73439
+752,Sweden,Country/Area,false,2005,153310,72758,80552
+752,Sweden,Country/Area,false,2010,177468,84516,92952
+752,Sweden,Country/Area,false,2015,190827,91591,99236
+752,Sweden,Country/Area,false,2020,200769,97601,103168
+752,Sweden,Country/Area,false,2024,223508,108403,115105
+826,United Kingdom,Country/Area,false,1990,3869251,1851301,2017950
+826,United Kingdom,Country/Area,false,1995,3958015,1896329,2061686
+826,United Kingdom,Country/Area,false,2000,3965079,1914402,2050677
+826,United Kingdom,Country/Area,false,2005,4236414,2101067,2135347
+826,United Kingdom,Country/Area,false,2010,4535077,2294685,2240392
+826,United Kingdom,Country/Area,false,2015,4583485,2353546,2229939
+826,United Kingdom,Country/Area,false,2020,4710579,2432789,2277790
+826,United Kingdom,Country/Area,false,2024,4804944,2479742,2325202
+925,Southern Europe,Subregion,true,1990,10381163,5250961,5130202
+925,Southern Europe,Subregion,true,1995,11086187,5559320,5526867
+925,Southern Europe,Subregion,true,2000,11216178,5640045,5576133
+925,Southern Europe,Subregion,true,2005,10737085,5417872,5319213
+925,Southern Europe,Subregion,true,2010,10833950,5460394,5373556
+925,Southern Europe,Subregion,true,2015,11356238,5746929,5609309
+925,Southern Europe,Subregion,true,2020,11909456,6072495,5836961
+925,Southern Europe,Subregion,true,2024,12511512,6383281,6128231
+8,Albania,Country/Area,false,1990,178747,99997,78750
+8,Albania,Country/Area,false,1995,394084,222098,171986
+8,Albania,Country/Area,false,2000,629192,353082,276110
+8,Albania,Country/Area,false,2005,784369,426610,357759
+8,Albania,Country/Area,false,2010,962514,498050,464464
+8,Albania,Country/Area,false,2015,985561,496575,488986
+8,Albania,Country/Area,false,2020,1103849,569411,534438
+8,Albania,Country/Area,false,2024,1216628,624694,591934
+20,Andorra,Country/Area,false,1990,143,69,74
+20,Andorra,Country/Area,false,1995,283,137,146
+20,Andorra,Country/Area,false,2000,436,211,225
+20,Andorra,Country/Area,false,2005,448,216,232
+20,Andorra,Country/Area,false,2010,1213,617,596
+20,Andorra,Country/Area,false,2015,1467,737,730
+20,Andorra,Country/Area,false,2020,1751,892,859
+20,Andorra,Country/Area,false,2024,1982,1005,977
+70,Bosnia and Herzegovina,Country/Area,false,1990,1108999,532254,576745
+70,Bosnia and Herzegovina,Country/Area,false,1995,1705561,816410,889151
+70,Bosnia and Herzegovina,Country/Area,false,2000,1624537,780134,844403
+70,Bosnia and Herzegovina,Country/Area,false,2005,1494812,717139,777673
+70,Bosnia and Herzegovina,Country/Area,false,2010,1481062,717540,763522
+70,Bosnia and Herzegovina,Country/Area,false,2015,1477261,713082,764179
+70,Bosnia and Herzegovina,Country/Area,false,2020,1542552,753023,789529
+70,Bosnia and Herzegovina,Country/Area,false,2024,1608324,788265,820059
+191,Croatia,Country/Area,false,1990,840829,389803,451026
+191,Croatia,Country/Area,false,1995,1056934,487419,569515
+191,Croatia,Country/Area,false,2000,1196319,556850,639469
+191,Croatia,Country/Area,false,2005,990980,459325,531655
+191,Croatia,Country/Area,false,2010,847561,390112,457449
+191,Croatia,Country/Area,false,2015,802347,372214,430133
+191,Croatia,Country/Area,false,2020,825039,393031,432008
+191,Croatia,Country/Area,false,2024,826166,394701,431465
+292,Gibraltar,Country/Area,false,1990,477,221,256
+292,Gibraltar,Country/Area,false,1995,486,227,259
+292,Gibraltar,Country/Area,false,2000,502,226,276
+292,Gibraltar,Country/Area,false,2005,510,247,263
+292,Gibraltar,Country/Area,false,2010,511,260,251
+292,Gibraltar,Country/Area,false,2015,517,257,260
+292,Gibraltar,Country/Area,false,2020,494,247,247
+292,Gibraltar,Country/Area,false,2024,474,239,235
+300,Greece,Country/Area,false,1990,878261,456529,421732
+300,Greece,Country/Area,false,1995,854601,443316,411285
+300,Greece,Country/Area,false,2000,857066,445967,411099
+300,Greece,Country/Area,false,2005,768388,400260,368128
+300,Greece,Country/Area,false,2010,703538,362633,340905
+300,Greece,Country/Area,false,2015,759916,396506,363410
+300,Greece,Country/Area,false,2020,775995,401639,374356
+300,Greece,Country/Area,false,2024,780112,404711,375401
+336,Holy See,Country/Area,false,1990,22,12,10
+336,Holy See,Country/Area,false,1995,30,15,15
+336,Holy See,Country/Area,false,2000,41,19,22
+336,Holy See,Country/Area,false,2005,52,24,28
+336,Holy See,Country/Area,false,2010,74,35,39
+336,Holy See,Country/Area,false,2015,128,65,63
+336,Holy See,Country/Area,false,2020,284,145,139
+336,Holy See,Country/Area,false,2024,313,55,258
+380,Italy,Country/Area,false,1990,3354372,1761146,1593226
+380,Italy,Country/Area,false,1995,3154012,1636193,1517819
+380,Italy,Country/Area,false,2000,2998648,1579426,1419222
+380,Italy,Country/Area,false,2005,2751018,1462077,1288941
+380,Italy,Country/Area,false,2010,2666862,1417859,1249003
+380,Italy,Country/Area,false,2015,2756727,1478831,1277896
+380,Italy,Country/Area,false,2020,2886481,1565119,1321362
+380,Italy,Country/Area,false,2024,2941444,1596680,1344764
+470,Malta,Country/Area,false,1990,66353,34842,31511
+470,Malta,Country/Area,false,1995,67484,35127,32357
+470,Malta,Country/Area,false,2000,64124,33153,30971
+470,Malta,Country/Area,false,2005,61981,31625,30356
+470,Malta,Country/Area,false,2010,58858,29759,29099
+470,Malta,Country/Area,false,2015,54505,27281,27224
+470,Malta,Country/Area,false,2020,49061,24271,24790
+470,Malta,Country/Area,false,2024,43940,21582,22358
+499,Montenegro,Country/Area,false,1990,108639,51515,57124
+499,Montenegro,Country/Area,false,1995,106877,49407,57470
+499,Montenegro,Country/Area,false,2000,102948,47338,55610
+499,Montenegro,Country/Area,false,2005,98615,45079,53536
+499,Montenegro,Country/Area,false,2010,100961,46139,54822
+499,Montenegro,Country/Area,false,2015,102965,47263,55702
+499,Montenegro,Country/Area,false,2020,94731,42165,52566
+499,Montenegro,Country/Area,false,2024,90678,40264,50414
+807,North Macedonia,Country/Area,false,1990,398374,195913,202461
+807,North Macedonia,Country/Area,false,1995,411470,204962,206508
+807,North Macedonia,Country/Area,false,2000,424184,215186,208998
+807,North Macedonia,Country/Area,false,2005,428969,217364,211605
+807,North Macedonia,Country/Area,false,2010,430535,217564,212971
+807,North Macedonia,Country/Area,false,2015,437223,220047,217176
+807,North Macedonia,Country/Area,false,2020,485263,247015,238248
+807,North Macedonia,Country/Area,false,2024,534616,273879,260737
+620,Portugal,Country/Area,false,1990,1589830,838232,751598
+620,Portugal,Country/Area,false,1995,1540545,806957,733588
+620,Portugal,Country/Area,false,2000,1554095,794090,760005
+620,Portugal,Country/Area,false,2005,1622764,835899,786865
+620,Portugal,Country/Area,false,2010,1727839,896115,831724
+620,Portugal,Country/Area,false,2015,1801647,933431,868216
+620,Portugal,Country/Area,false,2020,1729500,892766,836734
+620,Portugal,Country/Area,false,2024,1799179,921331,877848
+674,San Marino,Country/Area,false,1990,2457,833,1624
+674,San Marino,Country/Area,false,1995,2382,824,1558
+674,San Marino,Country/Area,false,2000,2237,774,1463
+674,San Marino,Country/Area,false,2005,2080,746,1334
+674,San Marino,Country/Area,false,2010,1954,716,1238
+674,San Marino,Country/Area,false,2015,1866,719,1147
+674,San Marino,Country/Area,false,2020,2433,1043,1390
+674,San Marino,Country/Area,false,2024,1991,846,1145
+688,Serbia,Country/Area,false,1990,366262,179110,187152
+688,Serbia,Country/Area,false,1995,428537,209419,219118
+688,Serbia,Country/Area,false,2000,476586,234858,241728
+688,Serbia,Country/Area,false,2005,510878,252927,257951
+688,Serbia,Country/Area,false,2010,620292,307252,313040
+688,Serbia,Country/Area,false,2015,775447,384434,391013
+688,Serbia,Country/Area,false,2020,859370,425914,433456
+688,Serbia,Country/Area,false,2024,963307,476573,486734
+705,Slovenia,Country/Area,false,1990,112702,44531,68171
+705,Slovenia,Country/Area,false,1995,124463,50563,73900
+705,Slovenia,Country/Area,false,2000,107988,44283,63705
+705,Slovenia,Country/Area,false,2005,94891,39057,55834
+705,Slovenia,Country/Area,false,2010,91568,37826,53742
+705,Slovenia,Country/Area,false,2015,91655,38505,53150
+705,Slovenia,Country/Area,false,2020,81068,34961,46107
+705,Slovenia,Country/Area,false,2024,78808,34130,44678
+724,Spain,Country/Area,false,1990,1374696,665954,708742
+724,Spain,Country/Area,false,1995,1238438,596246,642192
+724,Spain,Country/Area,false,2000,1177275,554448,622827
+724,Spain,Country/Area,false,2005,1126330,529277,597053
+724,Spain,Country/Area,false,2010,1138608,537917,600691
+724,Spain,Country/Area,false,2015,1307006,636982,670024
+724,Spain,Country/Area,false,2020,1471585,720853,750732
+724,Spain,Country/Area,false,2024,1623550,804326,819224
+926,Western Europe,Subregion,true,1990,6953771,3092354,3861417
+926,Western Europe,Subregion,true,1995,8144490,3614704,4529786
+926,Western Europe,Subregion,true,2000,7559096,3373498,4185598
+926,Western Europe,Subregion,true,2005,7799384,3625034,4174350
+926,Western Europe,Subregion,true,2010,8270225,3891121,4379104
+926,Western Europe,Subregion,true,2015,8471120,4022456,4448664
+926,Western Europe,Subregion,true,2020,8695422,4176162,4519260
+926,Western Europe,Subregion,true,2024,9039660,4379402,4660258
+40,Austria,Country/Area,false,1990,433951,199235,234716
+40,Austria,Country/Area,false,1995,418616,192109,226507
+40,Austria,Country/Area,false,2000,414141,190766,223375
+40,Austria,Country/Area,false,2005,408939,187685,221254
+40,Austria,Country/Area,false,2010,409023,188695,220328
+40,Austria,Country/Area,false,2015,411144,189952,221192
+40,Austria,Country/Area,false,2020,424072,197489,226583
+40,Austria,Country/Area,false,2024,430560,201425,229135
+56,Belgium,Country/Area,false,1990,312709,136682,176027
+56,Belgium,Country/Area,false,1995,305533,134877,170656
+56,Belgium,Country/Area,false,2000,313188,140165,173023
+56,Belgium,Country/Area,false,2005,374297,171568,202729
+56,Belgium,Country/Area,false,2010,405732,189360,216372
+56,Belgium,Country/Area,false,2015,438560,206934,231626
+56,Belgium,Country/Area,false,2020,482561,230352,252209
+56,Belgium,Country/Area,false,2024,521884,249181,272703
+250,France,Country/Area,false,1990,1413608,647597,766011
+250,France,Country/Area,false,1995,1629553,756244,873309
+250,France,Country/Area,false,2000,1721390,811029,910361
+250,France,Country/Area,false,2005,1855042,882393,972649
+250,France,Country/Area,false,2010,2042164,985143,1057021
+250,France,Country/Area,false,2015,2249670,1096837,1152833
+250,France,Country/Area,false,2020,2400208,1186981,1213227
+250,France,Country/Area,false,2024,2547158,1272021,1275137
+276,Germany,Country/Area,false,1990,3870620,1657971,2212649
+276,Germany,Country/Area,false,1995,4825017,2059158,2765859
+276,Germany,Country/Area,false,2000,4107120,1740022,2367098
+276,Germany,Country/Area,false,2005,4078804,1851115,2227689
+276,Germany,Country/Area,false,2010,4260810,1959021,2301789
+276,Germany,Country/Area,false,2015,4207460,1954146,2253314
+276,Germany,Country/Area,false,2020,4204441,1976808,2227633
+276,Germany,Country/Area,false,2024,4297233,2045557,2251676
+438,Liechtenstein,Country/Area,false,1990,22,14,8
+438,Liechtenstein,Country/Area,false,1995,28,17,11
+438,Liechtenstein,Country/Area,false,2000,52,27,25
+438,Liechtenstein,Country/Area,false,2005,154,125,29
+438,Liechtenstein,Country/Area,false,2010,264,217,47
+438,Liechtenstein,Country/Area,false,2015,293,247,46
+438,Liechtenstein,Country/Area,false,2020,314,272,42
+438,Liechtenstein,Country/Area,false,2024,346,305,41
+442,Luxembourg,Country/Area,false,1990,27725,11512,16213
+442,Luxembourg,Country/Area,false,1995,29087,12538,16549
+442,Luxembourg,Country/Area,false,2000,30943,13741,17202
+442,Luxembourg,Country/Area,false,2005,33941,15359,18582
+442,Luxembourg,Country/Area,false,2010,36675,16906,19769
+442,Luxembourg,Country/Area,false,2015,41099,19331,21768
+442,Luxembourg,Country/Area,false,2020,43235,20512,22723
+442,Luxembourg,Country/Area,false,2024,61859,29937,31922
+492,Monaco,Country/Area,false,1990,15534,7574,7960
+492,Monaco,Country/Area,false,1995,15692,7750,7942
+492,Monaco,Country/Area,false,2000,16367,8119,8248
+492,Monaco,Country/Area,false,2005,19616,9763,9853
+492,Monaco,Country/Area,false,2010,26148,12680,13468
+492,Monaco,Country/Area,false,2015,28636,14078,14558
+492,Monaco,Country/Area,false,2020,33812,16657,17155
+492,Monaco,Country/Area,false,2024,36682,17984,18698
+528,Netherlands,Country/Area,false,1990,482951,243340,239611
+528,Netherlands,Country/Area,false,1995,500299,251063,249236
+528,Netherlands,Country/Area,false,2000,515256,259336,255920
+528,Netherlands,Country/Area,false,2005,560613,283040,277573
+528,Netherlands,Country/Area,false,2010,597525,302623,294902
+528,Netherlands,Country/Area,false,2015,594329,300891,293438
+528,Netherlands,Country/Area,false,2020,599736,304010,295726
+528,Netherlands,Country/Area,false,2024,631391,319599,311792
+756,Switzerland,Country/Area,false,1990,396651,188429,208222
+756,Switzerland,Country/Area,false,1995,420665,200948,219717
+756,Switzerland,Country/Area,false,2000,440639,210293,230346
+756,Switzerland,Country/Area,false,2005,467978,223986,243992
+756,Switzerland,Country/Area,false,2010,491884,236476,255408
+756,Switzerland,Country/Area,false,2015,499929,240040,259889
+756,Switzerland,Country/Area,false,2020,507043,243081,263962
+756,Switzerland,Country/Area,false,2024,512547,243393,269154
+904,Latin America and the Caribbean,Geographic region,true,1990,14438417,7327380,7111037
+904,Latin America and the Caribbean,Geographic region,true,1995,18875340,9434123,9441217
+904,Latin America and the Caribbean,Geographic region,true,2000,23244130,11736372,11507758
+904,Latin America and the Caribbean,Geographic region,true,2005,28524869,14524796,14000073
+904,Latin America and the Caribbean,Geographic region,true,2010,32980368,16364214,16616154
+904,Latin America and the Caribbean,Geographic region,true,2015,34988655,17160062,17828593
+904,Latin America and the Caribbean,Geographic region,true,2020,42128506,20582373,21546133
+904,Latin America and the Caribbean,Geographic region,true,2024,48269815,23503504,24766311
+915,Caribbean,Subregion,true,1990,3701573,1746635,1954938
+915,Caribbean,Subregion,true,1995,4478041,2075341,2402700
+915,Caribbean,Subregion,true,2000,5176801,2401216,2775585
+915,Caribbean,Subregion,true,2005,5740662,2670200,3070462
+915,Caribbean,Subregion,true,2010,6767416,3159469,3607947
+915,Caribbean,Subregion,true,2015,7756792,3665353,4091439
+915,Caribbean,Subregion,true,2020,8763992,4218841,4545151
+915,Caribbean,Subregion,true,2024,9578534,4614516,4964018
+660,Anguilla,Country/Area,false,1990,2262,1166,1096
+660,Anguilla,Country/Area,false,1995,2205,1139,1066
+660,Anguilla,Country/Area,false,2000,2158,1114,1044
+660,Anguilla,Country/Area,false,2005,1776,916,860
+660,Anguilla,Country/Area,false,2010,1719,894,825
+660,Anguilla,Country/Area,false,2015,1572,824,748
+660,Anguilla,Country/Area,false,2020,1561,825,736
+660,Anguilla,Country/Area,false,2024,1614,850,764
+28,Antigua and Barbuda,Country/Area,false,1990,7368,3297,4071
+28,Antigua and Barbuda,Country/Area,false,1995,7792,3487,4305
+28,Antigua and Barbuda,Country/Area,false,2000,8297,3720,4577
+28,Antigua and Barbuda,Country/Area,false,2005,7978,3618,4360
+28,Antigua and Barbuda,Country/Area,false,2010,8143,3711,4432
+28,Antigua and Barbuda,Country/Area,false,2015,12860,6374,6486
+28,Antigua and Barbuda,Country/Area,false,2020,12999,6445,6554
+28,Antigua and Barbuda,Country/Area,false,2024,13111,6406,6705
+533,Aruba,Country/Area,false,1990,4564,1979,2585
+533,Aruba,Country/Area,false,1995,4844,2114,2730
+533,Aruba,Country/Area,false,2000,5433,2419,3014
+533,Aruba,Country/Area,false,2005,5447,2456,2991
+533,Aruba,Country/Area,false,2010,7117,3253,3864
+533,Aruba,Country/Area,false,2015,9011,4214,4797
+533,Aruba,Country/Area,false,2020,16628,7878,8750
+533,Aruba,Country/Area,false,2024,29305,13607,15698
+44,Bahamas,Country/Area,false,1990,2074,1017,1057
+44,Bahamas,Country/Area,false,1995,2064,1006,1058
+44,Bahamas,Country/Area,false,2000,2139,1041,1098
+44,Bahamas,Country/Area,false,2005,1985,958,1027
+44,Bahamas,Country/Area,false,2010,1867,915,952
+44,Bahamas,Country/Area,false,2015,1955,965,990
+44,Bahamas,Country/Area,false,2020,2042,1023,1019
+44,Bahamas,Country/Area,false,2024,2174,1086,1088
+52,Barbados,Country/Area,false,1990,20659,9627,11032
+52,Barbados,Country/Area,false,1995,20592,9691,10901
+52,Barbados,Country/Area,false,2000,20249,9693,10556
+52,Barbados,Country/Area,false,2005,20961,10098,10863
+52,Barbados,Country/Area,false,2010,20844,9904,10940
+52,Barbados,Country/Area,false,2015,20504,9773,10731
+52,Barbados,Country/Area,false,2020,19564,9487,10077
+52,Barbados,Country/Area,false,2024,19558,9475,10083
+535,"Bonaire, Sint Eustatius and Saba",Country/Area,false,1990,2852,1221,1631
+535,"Bonaire, Sint Eustatius and Saba",Country/Area,false,1995,2947,1271,1676
+535,"Bonaire, Sint Eustatius and Saba",Country/Area,false,2000,3052,1322,1730
+535,"Bonaire, Sint Eustatius and Saba",Country/Area,false,2005,3016,1310,1706
+535,"Bonaire, Sint Eustatius and Saba",Country/Area,false,2010,2883,1252,1631
+535,"Bonaire, Sint Eustatius and Saba",Country/Area,false,2015,3100,1345,1755
+535,"Bonaire, Sint Eustatius and Saba",Country/Area,false,2020,3524,1559,1965
+535,"Bonaire, Sint Eustatius and Saba",Country/Area,false,2024,4744,2087,2657
+92,British Virgin Islands,Country/Area,false,1990,3832,1640,2192
+92,British Virgin Islands,Country/Area,false,1995,3930,1689,2241
+92,British Virgin Islands,Country/Area,false,2000,4053,1751,2302
+92,British Virgin Islands,Country/Area,false,2005,3678,1604,2074
+92,British Virgin Islands,Country/Area,false,2010,4534,2007,2527
+92,British Virgin Islands,Country/Area,false,2015,4874,2154,2720
+92,British Virgin Islands,Country/Area,false,2020,5543,2438,3105
+92,British Virgin Islands,Country/Area,false,2024,6185,2675,3510
+136,Cayman Islands,Country/Area,false,1990,125,65,60
+136,Cayman Islands,Country/Area,false,1995,130,68,62
+136,Cayman Islands,Country/Area,false,2000,146,76,70
+136,Cayman Islands,Country/Area,false,2005,179,94,85
+136,Cayman Islands,Country/Area,false,2010,248,131,117
+136,Cayman Islands,Country/Area,false,2015,381,197,184
+136,Cayman Islands,Country/Area,false,2020,549,281,268
+136,Cayman Islands,Country/Area,false,2024,609,218,391
+192,Cuba,Country/Area,false,1990,839585,410341,429244
+192,Cuba,Country/Area,false,1995,917722,444283,473439
+192,Cuba,Country/Area,false,2000,1032762,491677,541085
+192,Cuba,Country/Area,false,2005,1093555,526368,567187
+192,Cuba,Country/Area,false,2010,1337631,659452,678179
+192,Cuba,Country/Area,false,2015,1519397,735609,783788
+192,Cuba,Country/Area,false,2020,1721822,849549,872273
+192,Cuba,Country/Area,false,2024,1879613,931799,947814
+531,Curaçao,Country/Area,false,1990,3029,1500,1529
+531,Curaçao,Country/Area,false,1995,3779,1884,1895
+531,Curaçao,Country/Area,false,2000,4701,2359,2342
+531,Curaçao,Country/Area,false,2005,4329,2192,2137
+531,Curaçao,Country/Area,false,2010,5354,2737,2617
+531,Curaçao,Country/Area,false,2015,5861,2997,2864
+531,Curaçao,Country/Area,false,2020,7666,3875,3791
+531,Curaçao,Country/Area,false,2024,10103,5032,5071
+212,Dominica,Country/Area,false,1990,18686,8149,10537
+212,Dominica,Country/Area,false,1995,20457,9100,11357
+212,Dominica,Country/Area,false,2000,22406,10119,12287
+212,Dominica,Country/Area,false,2005,21077,9347,11730
+212,Dominica,Country/Area,false,2010,20788,9111,11677
+212,Dominica,Country/Area,false,2015,21079,9151,11928
+212,Dominica,Country/Area,false,2020,20838,9009,11829
+212,Dominica,Country/Area,false,2024,21384,9232,12152
+214,Dominican Republic,Country/Area,false,1990,462285,188858,273427
+214,Dominican Republic,Country/Area,false,1995,657381,264426,392955
+214,Dominican Republic,Country/Area,false,2000,845469,366732,478737
+214,Dominican Republic,Country/Area,false,2005,962450,408232,554218
+214,Dominican Republic,Country/Area,false,2010,1212240,517265,694975
+214,Dominican Republic,Country/Area,false,2015,1454378,625920,828458
+214,Dominican Republic,Country/Area,false,2020,1691232,737275,953957
+214,Dominican Republic,Country/Area,false,2024,1917153,848532,1068621
+308,Grenada,Country/Area,false,1990,23961,10675,13286
+308,Grenada,Country/Area,false,1995,23988,10573,13415
+308,Grenada,Country/Area,false,2000,22073,9316,12757
+308,Grenada,Country/Area,false,2005,23589,10153,13436
+308,Grenada,Country/Area,false,2010,21140,8823,12317
+308,Grenada,Country/Area,false,2015,21750,9155,12595
+308,Grenada,Country/Area,false,2020,22210,10251,11959
+308,Grenada,Country/Area,false,2024,26300,12316,13984
+312,Guadeloupe,Country/Area,false,1990,7510,3368,4142
+312,Guadeloupe,Country/Area,false,1995,8368,3641,4727
+312,Guadeloupe,Country/Area,false,2000,9237,3920,5317
+312,Guadeloupe,Country/Area,false,2005,8488,3437,5051
+312,Guadeloupe,Country/Area,false,2010,10282,4127,6155
+312,Guadeloupe,Country/Area,false,2015,11416,4398,7018
+312,Guadeloupe,Country/Area,false,2020,11909,4653,7256
+312,Guadeloupe,Country/Area,false,2024,12374,4886,7488
+332,Haiti,Country/Area,false,1990,521381,290128,231253
+332,Haiti,Country/Area,false,1995,686087,360103,325984
+332,Haiti,Country/Area,false,2000,821140,424253,396887
+332,Haiti,Country/Area,false,2005,958254,499618,458636
+332,Haiti,Country/Area,false,2010,1157011,578350,578661
+332,Haiti,Country/Area,false,2015,1467970,773165,694805
+332,Haiti,Country/Area,false,2020,1764699,967516,797183
+332,Haiti,Country/Area,false,2024,2017692,1084638,933054
+388,Jamaica,Country/Area,false,1990,611422,271526,339896
+388,Jamaica,Country/Area,false,1995,811937,350959,460978
+388,Jamaica,Country/Area,false,2000,833377,356541,476836
+388,Jamaica,Country/Area,false,2005,895828,396226,499602
+388,Jamaica,Country/Area,false,2010,1005109,439069,566040
+388,Jamaica,Country/Area,false,2015,1084528,472847,611681
+388,Jamaica,Country/Area,false,2020,1175941,517947,657994
+388,Jamaica,Country/Area,false,2024,1248512,550194,698318
+474,Martinique,Country/Area,false,1990,10837,5507,5330
+474,Martinique,Country/Area,false,1995,12302,5939,6363
+474,Martinique,Country/Area,false,2000,13801,6393,7408
+474,Martinique,Country/Area,false,2005,13941,6418,7523
+474,Martinique,Country/Area,false,2010,14145,6475,7670
+474,Martinique,Country/Area,false,2015,12097,5264,6833
+474,Martinique,Country/Area,false,2020,12498,5447,7051
+474,Martinique,Country/Area,false,2024,12893,5658,7235
+500,Montserrat,Country/Area,false,1990,2006,952,1054
+500,Montserrat,Country/Area,false,1995,2272,1094,1178
+500,Montserrat,Country/Area,false,2000,2575,1257,1318
+500,Montserrat,Country/Area,false,2005,2791,1374,1417
+500,Montserrat,Country/Area,false,2010,2993,1478,1515
+500,Montserrat,Country/Area,false,2015,3134,1550,1584
+500,Montserrat,Country/Area,false,2020,3239,1612,1627
+500,Montserrat,Country/Area,false,2024,3341,1663,1678
+630,Puerto Rico,Country/Area,false,1990,922587,429672,492915
+630,Puerto Rico,Country/Area,false,1995,1043769,489142,554627
+630,Puerto Rico,Country/Area,false,2000,1181295,557047,624248
+630,Puerto Rico,Country/Area,false,2005,1357565,629911,727654
+630,Puerto Rico,Country/Area,false,2010,1554887,743189,811698
+630,Puerto Rico,Country/Area,false,2015,1708615,826241,882374
+630,Puerto Rico,Country/Area,false,2020,1886872,913872,973000
+630,Puerto Rico,Country/Area,false,2024,1948223,948147,1000076
+659,Saint Kitts and Nevis,Country/Area,false,1990,9854,4554,5300
+659,Saint Kitts and Nevis,Country/Area,false,1995,10825,5011,5814
+659,Saint Kitts and Nevis,Country/Area,false,2000,11826,5482,6344
+659,Saint Kitts and Nevis,Country/Area,false,2005,12011,5656,6355
+659,Saint Kitts and Nevis,Country/Area,false,2010,11543,5366,6177
+659,Saint Kitts and Nevis,Country/Area,false,2015,12179,5672,6507
+659,Saint Kitts and Nevis,Country/Area,false,2020,13154,6260,6894
+659,Saint Kitts and Nevis,Country/Area,false,2024,13872,6722,7150
+662,Saint Lucia,Country/Area,false,1990,14018,6271,7747
+662,Saint Lucia,Country/Area,false,1995,15676,6944,8732
+662,Saint Lucia,Country/Area,false,2000,17419,7684,9735
+662,Saint Lucia,Country/Area,false,2005,17110,7423,9687
+662,Saint Lucia,Country/Area,false,2010,17985,7700,10285
+662,Saint Lucia,Country/Area,false,2015,19620,8403,11217
+662,Saint Lucia,Country/Area,false,2020,20127,8578,11549
+662,Saint Lucia,Country/Area,false,2024,21706,9338,12368
+670,Saint Vincent and the Grenadines,Country/Area,false,1990,23344,10410,12934
+670,Saint Vincent and the Grenadines,Country/Area,false,1995,24675,10997,13678
+670,Saint Vincent and the Grenadines,Country/Area,false,2000,25484,11285,14199
+670,Saint Vincent and the Grenadines,Country/Area,false,2005,26574,11556,15018
+670,Saint Vincent and the Grenadines,Country/Area,false,2010,26840,11280,15560
+670,Saint Vincent and the Grenadines,Country/Area,false,2015,29222,12347,16875
+670,Saint Vincent and the Grenadines,Country/Area,false,2020,30568,13501,17067
+670,Saint Vincent and the Grenadines,Country/Area,false,2024,35264,15647,19617
+534,Sint Maarten (Dutch part),Country/Area,false,1990,1108,513,595
+534,Sint Maarten (Dutch part),Country/Area,false,1995,1320,618,702
+534,Sint Maarten (Dutch part),Country/Area,false,2000,1594,764,830
+534,Sint Maarten (Dutch part),Country/Area,false,2005,1655,798,857
+534,Sint Maarten (Dutch part),Country/Area,false,2010,1698,825,873
+534,Sint Maarten (Dutch part),Country/Area,false,2015,1793,874,919
+534,Sint Maarten (Dutch part),Country/Area,false,2020,1945,953,992
+534,Sint Maarten (Dutch part),Country/Area,false,2024,2464,1207,1257
+780,Trinidad and Tobago,Country/Area,false,1990,181630,82069,99561
+780,Trinidad and Tobago,Country/Area,false,1995,188536,87901,100635
+780,Trinidad and Tobago,Country/Area,false,2000,281792,122842,158950
+780,Trinidad and Tobago,Country/Area,false,2005,291912,128008,163904
+780,Trinidad and Tobago,Country/Area,false,2010,314851,139318,175533
+780,Trinidad and Tobago,Country/Area,false,2015,323450,142859,180591
+780,Trinidad and Tobago,Country/Area,false,2020,310552,135441,175111
+780,Trinidad and Tobago,Country/Area,false,2024,323630,139729,183901
+796,Turks and Caicos Islands,Country/Area,false,1990,2246,971,1275
+796,Turks and Caicos Islands,Country/Area,false,1995,1431,629,802
+796,Turks and Caicos Islands,Country/Area,false,2000,595,276,319
+796,Turks and Caicos Islands,Country/Area,false,2005,1039,443,596
+796,Turks and Caicos Islands,Country/Area,false,2010,2009,838,1171
+796,Turks and Caicos Islands,Country/Area,false,2015,2251,935,1316
+796,Turks and Caicos Islands,Country/Area,false,2020,2470,1028,1442
+796,Turks and Caicos Islands,Country/Area,false,2024,2663,1109,1554
+850,United States Virgin Islands,Country/Area,false,1990,2348,1159,1189
+850,United States Virgin Islands,Country/Area,false,1995,3012,1632,1380
+850,United States Virgin Islands,Country/Area,false,2000,3728,2133,1595
+850,United States Virgin Islands,Country/Area,false,2005,3474,1986,1488
+850,United States Virgin Islands,Country/Area,false,2010,3555,1999,1556
+850,United States Virgin Islands,Country/Area,false,2015,3795,2120,1675
+850,United States Virgin Islands,Country/Area,false,2020,3840,2138,1702
+850,United States Virgin Islands,Country/Area,false,2024,4047,2263,1784
+916,Central America,Subregion,true,1990,6641926,3617882,3024044
+916,Central America,Subregion,true,1995,9481989,5031175,4450814
+916,Central America,Subregion,true,2000,11826660,6406923,5419737
+916,Central America,Subregion,true,2005,14379127,7853755,6525372
+916,Central America,Subregion,true,2010,15814764,8363460,7451304
+916,Central America,Subregion,true,2015,16402048,8478458,7923590
+916,Central America,Subregion,true,2020,16455194,8406843,8048351
+916,Central America,Subregion,true,2024,17447447,8916406,8531041
+84,Belize,Country/Area,false,1990,3528,1570,1958
+84,Belize,Country/Area,false,1995,3627,1650,1977
+84,Belize,Country/Area,false,2000,3849,1810,2039
+84,Belize,Country/Area,false,2005,4380,2104,2276
+84,Belize,Country/Area,false,2010,5247,2577,2670
+84,Belize,Country/Area,false,2015,5970,2960,3010
+84,Belize,Country/Area,false,2020,6694,3329,3365
+84,Belize,Country/Area,false,2024,7383,3609,3774
+188,Costa Rica,Country/Area,false,1990,22922,10364,12558
+188,Costa Rica,Country/Area,false,1995,22763,10274,12489
+188,Costa Rica,Country/Area,false,2000,26493,12239,14254
+188,Costa Rica,Country/Area,false,2005,30258,14284,15974
+188,Costa Rica,Country/Area,false,2010,34241,16595,17646
+188,Costa Rica,Country/Area,false,2015,39023,18935,20088
+188,Costa Rica,Country/Area,false,2020,43504,21355,22149
+188,Costa Rica,Country/Area,false,2024,50982,24827,26155
+222,El Salvador,Country/Area,false,1990,955569,464468,491101
+222,El Salvador,Country/Area,false,1995,1005420,468462,536958
+222,El Salvador,Country/Area,false,2000,906731,466346,440385
+222,El Salvador,Country/Area,false,2005,1108043,574901,533142
+222,El Salvador,Country/Area,false,2010,1359464,681781,677683
+222,El Salvador,Country/Area,false,2015,1541873,779097,762776
+222,El Salvador,Country/Area,false,2020,1679667,834112,845555
+222,El Salvador,Country/Area,false,2024,1834670,930630,904040
+320,Guatemala,Country/Area,false,1990,323376,180564,142812
+320,Guatemala,Country/Area,false,1995,429957,234657,195300
+320,Guatemala,Country/Area,false,2000,545695,293381,252314
+320,Guatemala,Country/Area,false,2005,737245,418387,318858
+320,Guatemala,Country/Area,false,2010,919782,533879,385903
+320,Guatemala,Country/Area,false,2015,1067787,605322,462465
+320,Guatemala,Country/Area,false,2020,1282668,723501,559167
+320,Guatemala,Country/Area,false,2024,1460232,830605,629627
+340,Honduras,Country/Area,false,1990,157813,75686,82127
+340,Honduras,Country/Area,false,1995,235452,105918,129534
+340,Honduras,Country/Area,false,2000,316051,155675,160376
+340,Honduras,Country/Area,false,2005,456501,229392,227109
+340,Honduras,Country/Area,false,2010,604765,308773,295992
+340,Honduras,Country/Area,false,2015,751534,370512,381022
+340,Honduras,Country/Area,false,2020,1060598,504740,555858
+340,Honduras,Country/Area,false,2024,1397584,684341,713243
+484,Mexico,Country/Area,false,1990,4588874,2615460,1973414
+484,Mexico,Country/Area,false,1995,7165639,3933966,3231673
+484,Mexico,Country/Area,false,2000,9367663,5171503,4196160
+484,Mexico,Country/Area,false,2005,11329536,6285584,5043952
+484,Mexico,Country/Area,false,2010,12108928,6461255,5647673
+484,Mexico,Country/Area,false,2015,12184226,6341569,5842657
+484,Mexico,Country/Area,false,2020,11452717,5889955,5562762
+484,Mexico,Country/Area,false,2024,11596529,5931216,5665313
+558,Nicaragua,Country/Area,false,1990,445757,216840,228917
+558,Nicaragua,Country/Area,false,1995,487148,228655,258493
+558,Nicaragua,Country/Area,false,2000,494067,240070,253997
+558,Nicaragua,Country/Area,false,2005,545324,260312,285012
+558,Nicaragua,Country/Area,false,2010,609093,286654,322439
+558,Nicaragua,Country/Area,false,2015,633892,283085,350807
+558,Nicaragua,Country/Area,false,2020,749552,351291,398261
+558,Nicaragua,Country/Area,false,2024,905251,422954,482297
+591,Panama,Country/Area,false,1990,144087,52930,91157
+591,Panama,Country/Area,false,1995,131983,47593,84390
+591,Panama,Country/Area,false,2000,166111,65899,100212
+591,Panama,Country/Area,false,2005,167840,68791,99049
+591,Panama,Country/Area,false,2010,173244,71946,101298
+591,Panama,Country/Area,false,2015,177743,76978,100765
+591,Panama,Country/Area,false,2020,179794,78560,101234
+591,Panama,Country/Area,false,2024,194816,88224,106592
+931,South America,Subregion,true,1990,4094918,1962863,2132055
+931,South America,Subregion,true,1995,4915310,2327607,2587703
+931,South America,Subregion,true,2000,6240669,2928233,3312436
+931,South America,Subregion,true,2005,8405080,4000841,4404239
+931,South America,Subregion,true,2010,10398188,4841285,5556903
+931,South America,Subregion,true,2015,10829815,5016251,5813564
+931,South America,Subregion,true,2020,16909320,7956689,8952631
+931,South America,Subregion,true,2024,21243834,9972582,11271252
+32,Argentina,Country/Area,false,1990,406466,200817,205649
+32,Argentina,Country/Area,false,1995,445110,216256,228854
+32,Argentina,Country/Area,false,2000,571985,280474,291511
+32,Argentina,Country/Area,false,2005,824076,416990,407086
+32,Argentina,Country/Area,false,2010,877341,442328,435013
+32,Argentina,Country/Area,false,2015,895980,448245,447735
+32,Argentina,Country/Area,false,2020,1014400,509140,505260
+32,Argentina,Country/Area,false,2024,1183381,591163,592218
+68,Bolivia (Plurinational State of),Country/Area,false,1990,199843,105342,94501
+68,Bolivia (Plurinational State of),Country/Area,false,1995,236253,120248,116005
+68,Bolivia (Plurinational State of),Country/Area,false,2000,281557,142017,139540
+68,Bolivia (Plurinational State of),Country/Area,false,2005,456266,221263,235003
+68,Bolivia (Plurinational State of),Country/Area,false,2010,648912,305204,343708
+68,Bolivia (Plurinational State of),Country/Area,false,2015,646591,301024,345567
+68,Bolivia (Plurinational State of),Country/Area,false,2020,744014,340186,403828
+68,Bolivia (Plurinational State of),Country/Area,false,2024,783473,353922,429551
+76,Brazil,Country/Area,false,1990,446721,216394,230327
+76,Brazil,Country/Area,false,1995,626103,301024,325079
+76,Brazil,Country/Area,false,2000,902341,431779,470562
+76,Brazil,Country/Area,false,2005,1215342,587597,627745
+76,Brazil,Country/Area,false,2010,1365997,623308,742689
+76,Brazil,Country/Area,false,2015,1402267,627794,774473
+76,Brazil,Country/Area,false,2020,1854912,831849,1023063
+76,Brazil,Country/Area,false,2024,2194325,974352,1219973
+152,Chile,Country/Area,false,1990,390979,199446,191533
+152,Chile,Country/Area,false,1995,391356,194306,197050
+152,Chile,Country/Area,false,2000,393879,193536,200343
+152,Chile,Country/Area,false,2005,419855,205515,214340
+152,Chile,Country/Area,false,2010,435797,211924,223873
+152,Chile,Country/Area,false,2015,419035,202406,216629
+152,Chile,Country/Area,false,2020,423400,201826,221574
+152,Chile,Country/Area,false,2024,444451,212760,231691
+170,Colombia,Country/Area,false,1990,1000769,461231,539538
+170,Colombia,Country/Area,false,1995,1181011,555102,625909
+170,Colombia,Country/Area,false,2000,1469973,658344,811629
+170,Colombia,Country/Area,false,2005,1823207,828219,994988
+170,Colombia,Country/Area,false,2010,2558298,1170585,1387713
+170,Colombia,Country/Area,false,2015,2720321,1231061,1489260
+170,Colombia,Country/Area,false,2020,3165293,1431217,1734076
+170,Colombia,Country/Area,false,2024,3652238,1642681,2009557
+218,Ecuador,Country/Area,false,1990,209258,106781,102477
+218,Ecuador,Country/Area,false,1995,316260,151620,164640
+218,Ecuador,Country/Area,false,2000,510456,254720,255736
+218,Ecuador,Country/Area,false,2005,935700,466234,469466
+218,Ecuador,Country/Area,false,2010,1122949,548587,574362
+218,Ecuador,Country/Area,false,2015,1066457,510028,556429
+218,Ecuador,Country/Area,false,2020,1118570,541114,577456
+218,Ecuador,Country/Area,false,2024,1243065,600352,642713
+238,Falkland Islands (Malvinas),Country/Area,false,1990,1082,933,149
+238,Falkland Islands (Malvinas),Country/Area,false,1995,1839,1523,316
+238,Falkland Islands (Malvinas),Country/Area,false,2000,1525,1069,456
+238,Falkland Islands (Malvinas),Country/Area,false,2005,1100,635,465
+238,Falkland Islands (Malvinas),Country/Area,false,2010,414,194,220
+238,Falkland Islands (Malvinas),Country/Area,false,2015,193,83,110
+238,Falkland Islands (Malvinas),Country/Area,false,2020,106,48,58
+238,Falkland Islands (Malvinas),Country/Area,false,2024,93,39,54
+254,French Guiana,Country/Area,false,1990,3047,1385,1662
+254,French Guiana,Country/Area,false,1995,3257,1431,1826
+254,French Guiana,Country/Area,false,2000,3554,1508,2046
+254,French Guiana,Country/Area,false,2005,3694,1559,2135
+254,French Guiana,Country/Area,false,2010,3815,1599,2216
+254,French Guiana,Country/Area,false,2015,4106,1647,2459
+254,French Guiana,Country/Area,false,2020,4128,1676,2452
+254,French Guiana,Country/Area,false,2024,4490,1908,2582
+328,Guyana,Country/Area,false,1990,217690,102421,115269
+328,Guyana,Country/Area,false,1995,244138,104432,139706
+328,Guyana,Country/Area,false,2000,341369,156560,184809
+328,Guyana,Country/Area,false,2005,386766,182248,204518
+328,Guyana,Country/Area,false,2010,404368,181894,222474
+328,Guyana,Country/Area,false,2015,429943,194836,235107
+328,Guyana,Country/Area,false,2020,429266,198806,230460
+328,Guyana,Country/Area,false,2024,469649,214246,255403
+600,Paraguay,Country/Area,false,1990,321268,134801,186467
+600,Paraguay,Country/Area,false,1995,341859,142579,199280
+600,Paraguay,Country/Area,false,2000,364636,155304,209332
+600,Paraguay,Country/Area,false,2005,476193,206012,270181
+600,Paraguay,Country/Area,false,2010,681322,293149,388173
+600,Paraguay,Country/Area,false,2015,674976,294805,380171
+600,Paraguay,Country/Area,false,2020,708390,304880,403510
+600,Paraguay,Country/Area,false,2024,746362,321473,424889
+604,Peru,Country/Area,false,1990,302008,144228,157780
+604,Peru,Country/Area,false,1995,478308,222908,255400
+604,Peru,Country/Area,false,2000,634278,294400,339878
+604,Peru,Country/Area,false,2005,914622,434897,479725
+604,Peru,Country/Area,false,2010,1231719,562035,669684
+604,Peru,Country/Area,false,2015,1314688,612912,701776
+604,Peru,Country/Area,false,2020,1460493,682941,777552
+604,Peru,Country/Area,false,2024,1672482,781426,891056
+740,Suriname,Country/Area,false,1990,201053,95180,105873
+740,Suriname,Country/Area,false,1995,214997,101453,113544
+740,Suriname,Country/Area,false,2000,224382,105177,119205
+740,Suriname,Country/Area,false,2005,240484,110917,129567
+740,Suriname,Country/Area,false,2010,243661,110646,133015
+740,Suriname,Country/Area,false,2015,238769,107906,130863
+740,Suriname,Country/Area,false,2020,250122,111422,138700
+740,Suriname,Country/Area,false,2024,258026,113376,144650
+858,Uruguay,Country/Area,false,1990,178551,90216,88335
+858,Uruguay,Country/Area,false,1995,186030,91635,94395
+858,Uruguay,Country/Area,false,2000,202378,99265,103113
+858,Uruguay,Country/Area,false,2005,256391,126937,129454
+858,Uruguay,Country/Area,false,2010,272665,134699,137966
+858,Uruguay,Country/Area,false,2015,256293,125909,130384
+858,Uruguay,Country/Area,false,2020,259028,125621,133407
+858,Uruguay,Country/Area,false,2024,263285,126978,136307
+862,Venezuela (Bolivarian Republic of),Country/Area,false,1990,216183,103688,112495
+862,Venezuela (Bolivarian Republic of),Country/Area,false,1995,248789,123090,125699
+862,Venezuela (Bolivarian Republic of),Country/Area,false,2000,338356,154080,184276
+862,Venezuela (Bolivarian Republic of),Country/Area,false,2005,451384,211818,239566
+862,Venezuela (Bolivarian Republic of),Country/Area,false,2010,550930,255133,295797
+862,Venezuela (Bolivarian Republic of),Country/Area,false,2015,760196,357595,402601
+862,Venezuela (Bolivarian Republic of),Country/Area,false,2020,5477198,2675963,2801235
+862,Venezuela (Bolivarian Republic of),Country/Area,false,2024,8328514,4037906,4290608
+905,Northern America,Geographic region,true,1990,2850358,1341802,1508556
+905,Northern America,Geographic region,true,1995,3146192,1473573,1672619
+905,Northern America,Geographic region,true,2000,3279199,1586239,1692960
+905,Northern America,Geographic region,true,2005,3590846,1745166,1845680
+905,Northern America,Geographic region,true,2010,4046448,1999916,2046532
+905,Northern America,Geographic region,true,2015,4294317,2140994,2153323
+905,Northern America,Geographic region,true,2020,4411379,2196741,2214638
+905,Northern America,Geographic region,true,2024,4554127,2271531,2282596
+60,Bermuda,Country/Area,false,1990,433,221,212
+60,Bermuda,Country/Area,false,1995,473,243,230
+60,Bermuda,Country/Area,false,2000,537,274,263
+60,Bermuda,Country/Area,false,2005,638,320,318
+60,Bermuda,Country/Area,false,2010,748,376,372
+60,Bermuda,Country/Area,false,2015,871,448,423
+60,Bermuda,Country/Area,false,2020,1051,526,525
+60,Bermuda,Country/Area,false,2024,1100,455,645
+124,Canada,Country/Area,false,1990,1114493,483057,631436
+124,Canada,Country/Area,false,1995,1273577,539167,734410
+124,Canada,Country/Area,false,2000,1248046,571442,676604
+124,Canada,Country/Area,false,2005,1255998,570434,685564
+124,Canada,Country/Area,false,2010,1255259,586533,668726
+124,Canada,Country/Area,false,2015,1307957,621526,686431
+124,Canada,Country/Area,false,2020,1310121,625749,684372
+124,Canada,Country/Area,false,2024,1347381,656580,690801
+304,Greenland,Country/Area,false,1990,10313,4122,6191
+304,Greenland,Country/Area,false,1995,11442,4556,6886
+304,Greenland,Country/Area,false,2000,12905,5224,7681
+304,Greenland,Country/Area,false,2005,13706,5606,8100
+304,Greenland,Country/Area,false,2010,15437,6523,8914
+304,Greenland,Country/Area,false,2015,16944,7272,9672
+304,Greenland,Country/Area,false,2020,17726,7640,10086
+304,Greenland,Country/Area,false,2024,18491,7974,10517
+666,Saint Pierre and Miquelon,Country/Area,false,1990,61,33,28
+666,Saint Pierre and Miquelon,Country/Area,false,1995,85,56,29
+666,Saint Pierre and Miquelon,Country/Area,false,2000,112,80,32
+666,Saint Pierre and Miquelon,Country/Area,false,2005,106,68,38
+666,Saint Pierre and Miquelon,Country/Area,false,2010,105,57,48
+666,Saint Pierre and Miquelon,Country/Area,false,2015,111,62,49
+666,Saint Pierre and Miquelon,Country/Area,false,2020,122,70,52
+666,Saint Pierre and Miquelon,Country/Area,false,2024,156,88,68
+840,United States of America,Country/Area,false,1990,1725058,854369,870689
+840,United States of America,Country/Area,false,1995,1860615,929551,931064
+840,United States of America,Country/Area,false,2000,2017599,1009219,1008380
+840,United States of America,Country/Area,false,2005,2320398,1168738,1151660
+840,United States of America,Country/Area,false,2010,2774899,1406427,1368472
+840,United States of America,Country/Area,false,2015,2968434,1511686,1456748
+840,United States of America,Country/Area,false,2020,3082359,1562756,1519603
+840,United States of America,Country/Area,false,2024,3186999,1606434,1580565
+909,Oceania,Geographic region,true,1990,819761,404366,415395
+909,Oceania,Geographic region,true,1995,929288,458553,470735
+909,Oceania,Geographic region,true,2000,1071329,528389,542940
+909,Oceania,Geographic region,true,2005,1195774,594325,601449
+909,Oceania,Geographic region,true,2010,1353618,678652,674966
+909,Oceania,Geographic region,true,2015,1492055,752708,739347
+909,Oceania,Geographic region,true,2020,1549157,788201,760956
+909,Oceania,Geographic region,true,2024,1602503,817862,784641
+927,Australia/New Zealand,Subregion,true,1990,580043,288529,291514
+927,Australia/New Zealand,Subregion,true,1995,661841,329621,332220
+927,Australia/New Zealand,Subregion,true,2000,765869,380777,385092
+927,Australia/New Zealand,Subregion,true,2005,855565,430050,425515
+927,Australia/New Zealand,Subregion,true,2010,982983,499295,483688
+927,Australia/New Zealand,Subregion,true,2015,1078774,552222,526552
+927,Australia/New Zealand,Subregion,true,2020,1100151,568141,532010
+927,Australia/New Zealand,Subregion,true,2024,1110490,573608,536882
+36,Australia,Country/Area,false,1990,250909,121381,129528
+36,Australia,Country/Area,false,1995,280785,135803,144982
+36,Australia,Country/Area,false,2000,311529,149813,161716
+36,Australia,Country/Area,false,2005,337326,164986,172340
+36,Australia,Country/Area,false,2010,362178,179205,182973
+36,Australia,Country/Area,false,2015,403333,205320,198013
+36,Australia,Country/Area,false,2020,420672,219067,201605
+36,Australia,Country/Area,false,2024,430718,224407,206311
+554,New Zealand,Country/Area,false,1990,329134,167148,161986
+554,New Zealand,Country/Area,false,1995,381056,193818,187238
+554,New Zealand,Country/Area,false,2000,454340,230964,223376
+554,New Zealand,Country/Area,false,2005,518239,265064,253175
+554,New Zealand,Country/Area,false,2010,620805,320090,300715
+554,New Zealand,Country/Area,false,2015,675441,346902,328539
+554,New Zealand,Country/Area,false,2020,679479,349074,330405
+554,New Zealand,Country/Area,false,2024,679772,349201,330571
+928,Melanesia,Subregion,true,1990,102238,48564,53674
+928,Melanesia,Subregion,true,1995,118072,56153,61919
+928,Melanesia,Subregion,true,2000,135638,64407,71231
+928,Melanesia,Subregion,true,2005,159726,75570,84156
+928,Melanesia,Subregion,true,2010,184414,87537,96877
+928,Melanesia,Subregion,true,2015,206764,97621,109143
+928,Melanesia,Subregion,true,2020,221491,105380,116111
+928,Melanesia,Subregion,true,2024,244711,118703,126008
+242,Fiji,Country/Area,false,1990,65039,31013,34026
+242,Fiji,Country/Area,false,1995,78323,37414,40909
+242,Fiji,Country/Area,false,2000,95570,45392,50178
+242,Fiji,Country/Area,false,2005,117629,55678,61951
+242,Fiji,Country/Area,false,2010,138607,65760,72847
+242,Fiji,Country/Area,false,2015,158026,74909,83117
+242,Fiji,Country/Area,false,2020,169411,80490,88921
+242,Fiji,Country/Area,false,2024,181025,85966,95059
+540,New Caledonia,Country/Area,false,1990,3957,1842,2115
+540,New Caledonia,Country/Area,false,1995,4324,2013,2311
+540,New Caledonia,Country/Area,false,2000,4675,2145,2530
+540,New Caledonia,Country/Area,false,2005,4971,2357,2614
+540,New Caledonia,Country/Area,false,2010,5055,2493,2562
+540,New Caledonia,Country/Area,false,2015,5112,2490,2622
+540,New Caledonia,Country/Area,false,2020,5097,2503,2594
+540,New Caledonia,Country/Area,false,2024,5082,2499,2583
+598,Papua New Guinea,Country/Area,false,1990,26144,12326,13818
+598,Papua New Guinea,Country/Area,false,1995,27421,12845,14576
+598,Papua New Guinea,Country/Area,false,2000,26811,12456,14355
+598,Papua New Guinea,Country/Area,false,2005,27858,12765,15093
+598,Papua New Guinea,Country/Area,false,2010,30830,14147,16683
+598,Papua New Guinea,Country/Area,false,2015,34339,15599,18740
+598,Papua New Guinea,Country/Area,false,2020,34471,15473,18998
+598,Papua New Guinea,Country/Area,false,2024,35050,15666,19384
+90,Solomon Islands,Country/Area,false,1990,2171,973,1198
+90,Solomon Islands,Country/Area,false,1995,2348,1080,1268
+90,Solomon Islands,Country/Area,false,2000,2398,1199,1199
+90,Solomon Islands,Country/Area,false,2005,2671,1303,1368
+90,Solomon Islands,Country/Area,false,2010,3024,1481,1543
+90,Solomon Islands,Country/Area,false,2015,3447,1691,1756
+90,Solomon Islands,Country/Area,false,2020,4047,2030,2017
+90,Solomon Islands,Country/Area,false,2024,8352,4808,3544
+548,Vanuatu,Country/Area,false,1990,4927,2410,2517
+548,Vanuatu,Country/Area,false,1995,5656,2801,2855
+548,Vanuatu,Country/Area,false,2000,6184,3215,2969
+548,Vanuatu,Country/Area,false,2005,6597,3467,3130
+548,Vanuatu,Country/Area,false,2010,6898,3656,3242
+548,Vanuatu,Country/Area,false,2015,5840,2932,2908
+548,Vanuatu,Country/Area,false,2020,8465,4884,3581
+548,Vanuatu,Country/Area,false,2024,15202,9764,5438
+954,Micronesia,Subregion,true,1990,17262,8265,8997
+954,Micronesia,Subregion,true,1995,19869,9732,10137
+954,Micronesia,Subregion,true,2000,22524,11075,11449
+954,Micronesia,Subregion,true,2005,24407,12085,12322
+954,Micronesia,Subregion,true,2010,24603,12295,12308
+954,Micronesia,Subregion,true,2015,25218,12630,12588
+954,Micronesia,Subregion,true,2020,27219,13576,13643
+954,Micronesia,Subregion,true,2024,29390,14722,14668
+316,Guam,Country/Area,false,1990,1539,670,869
+316,Guam,Country/Area,false,1995,1810,854,956
+316,Guam,Country/Area,false,2000,2054,1044,1010
+316,Guam,Country/Area,false,2005,1751,883,868
+316,Guam,Country/Area,false,2010,1228,575,653
+316,Guam,Country/Area,false,2015,1134,535,599
+316,Guam,Country/Area,false,2020,1155,540,615
+316,Guam,Country/Area,false,2024,1179,558,621
+296,Kiribati,Country/Area,false,1990,3919,1806,2113
+296,Kiribati,Country/Area,false,1995,3882,1802,2080
+296,Kiribati,Country/Area,false,2000,3819,1785,2034
+296,Kiribati,Country/Area,false,2005,3783,1757,2026
+296,Kiribati,Country/Area,false,2010,3344,1574,1770
+296,Kiribati,Country/Area,false,2015,4086,1956,2130
+296,Kiribati,Country/Area,false,2020,5053,2417,2636
+296,Kiribati,Country/Area,false,2024,6306,3079,3227
+584,Marshall Islands,Country/Area,false,1990,314,163,151
+584,Marshall Islands,Country/Area,false,1995,385,209,176
+584,Marshall Islands,Country/Area,false,2000,468,241,227
+584,Marshall Islands,Country/Area,false,2005,435,217,218
+584,Marshall Islands,Country/Area,false,2010,379,188,191
+584,Marshall Islands,Country/Area,false,2015,379,188,191
+584,Marshall Islands,Country/Area,false,2020,387,195,192
+584,Marshall Islands,Country/Area,false,2024,400,202,198
+583,Micronesia (Fed. States of),Country/Area,false,1990,4940,2583,2357
+583,Micronesia (Fed. States of),Country/Area,false,1995,7116,3669,3447
+583,Micronesia (Fed. States of),Country/Area,false,2000,9334,4737,4597
+583,Micronesia (Fed. States of),Country/Area,false,2005,11237,5664,5573
+583,Micronesia (Fed. States of),Country/Area,false,2010,12464,6274,6190
+583,Micronesia (Fed. States of),Country/Area,false,2015,12401,6265,6136
+583,Micronesia (Fed. States of),Country/Area,false,2020,13033,6571,6462
+583,Micronesia (Fed. States of),Country/Area,false,2024,13568,6845,6723
+520,Nauru,Country/Area,false,1990,1370,627,743
+520,Nauru,Country/Area,false,1995,1482,705,777
+520,Nauru,Country/Area,false,2000,1565,755,810
+520,Nauru,Country/Area,false,2005,1836,924,912
+520,Nauru,Country/Area,false,2010,2092,1065,1027
+520,Nauru,Country/Area,false,2015,2196,1096,1100
+520,Nauru,Country/Area,false,2020,2345,1150,1195
+520,Nauru,Country/Area,false,2024,2484,1226,1258
+580,Northern Mariana Islands,Country/Area,false,1990,2229,1051,1178
+580,Northern Mariana Islands,Country/Area,false,1995,2359,1128,1231
+580,Northern Mariana Islands,Country/Area,false,2000,2480,1191,1289
+580,Northern Mariana Islands,Country/Area,false,2005,2549,1257,1292
+580,Northern Mariana Islands,Country/Area,false,2010,2542,1292,1250
+580,Northern Mariana Islands,Country/Area,false,2015,2532,1296,1236
+580,Northern Mariana Islands,Country/Area,false,2020,2664,1354,1310
+580,Northern Mariana Islands,Country/Area,false,2024,2779,1412,1367
+585,Palau,Country/Area,false,1990,2951,1365,1586
+585,Palau,Country/Area,false,1995,2835,1365,1470
+585,Palau,Country/Area,false,2000,2804,1322,1482
+585,Palau,Country/Area,false,2005,2816,1383,1433
+585,Palau,Country/Area,false,2010,2554,1327,1227
+585,Palau,Country/Area,false,2015,2490,1294,1196
+585,Palau,Country/Area,false,2020,2582,1349,1233
+585,Palau,Country/Area,false,2024,2674,1400,1274
+957,Polynesia,Subregion,true,1990,120218,59008,61210
+957,Polynesia,Subregion,true,1995,129506,63047,66459
+957,Polynesia,Subregion,true,2000,147298,72130,75168
+957,Polynesia,Subregion,true,2005,156076,76620,79456
+957,Polynesia,Subregion,true,2010,161618,79525,82093
+957,Polynesia,Subregion,true,2015,181299,90235,91064
+957,Polynesia,Subregion,true,2020,200296,101104,99192
+957,Polynesia,Subregion,true,2024,217912,110829,107083
+16,American Samoa,Country/Area,false,1990,1085,583,502
+16,American Samoa,Country/Area,false,1995,1625,867,758
+16,American Samoa,Country/Area,false,2000,2183,1153,1030
+16,American Samoa,Country/Area,false,2005,2148,1126,1022
+16,American Samoa,Country/Area,false,2010,2341,1212,1129
+16,American Samoa,Country/Area,false,2015,2452,1265,1187
+16,American Samoa,Country/Area,false,2020,2952,1540,1412
+16,American Samoa,Country/Area,false,2024,3362,1783,1579
+184,Cook Islands,Country/Area,false,1990,17630,8398,9232
+184,Cook Islands,Country/Area,false,1995,16916,8030,8886
+184,Cook Islands,Country/Area,false,2000,19708,9506,10202
+184,Cook Islands,Country/Area,false,2005,20294,9779,10515
+184,Cook Islands,Country/Area,false,2010,20294,9749,10545
+184,Cook Islands,Country/Area,false,2015,20558,9947,10611
+184,Cook Islands,Country/Area,false,2020,20134,9682,10452
+184,Cook Islands,Country/Area,false,2024,20288,9809,10479
+258,French Polynesia,Country/Area,false,1990,3056,1551,1505
+258,French Polynesia,Country/Area,false,1995,3544,1782,1762
+258,French Polynesia,Country/Area,false,2000,4080,2021,2059
+258,French Polynesia,Country/Area,false,2005,2549,1278,1271
+258,French Polynesia,Country/Area,false,2010,1312,698,614
+258,French Polynesia,Country/Area,false,2015,1674,940,734
+258,French Polynesia,Country/Area,false,2020,1915,1068,847
+258,French Polynesia,Country/Area,false,2024,2008,1033,975
+570,Niue,Country/Area,false,1990,5640,2727,2913
+570,Niue,Country/Area,false,1995,5673,2702,2971
+570,Niue,Country/Area,false,2000,5870,2791,3079
+570,Niue,Country/Area,false,2005,5554,2634,2920
+570,Niue,Country/Area,false,2010,5231,2457,2774
+570,Niue,Country/Area,false,2015,5059,2360,2699
+570,Niue,Country/Area,false,2020,4968,2321,2647
+570,Niue,Country/Area,false,2024,4955,2316,2639
+882,Samoa,Country/Area,false,1990,64643,31380,33263
+882,Samoa,Country/Area,false,1995,69079,33272,35807
+882,Samoa,Country/Area,false,2000,77905,37743,40162
+882,Samoa,Country/Area,false,2005,84416,41047,43369
+882,Samoa,Country/Area,false,2010,88359,43100,45259
+882,Samoa,Country/Area,false,2015,97923,48234,49689
+882,Samoa,Country/Area,false,2020,109124,54378,54746
+882,Samoa,Country/Area,false,2024,119313,59862,59451
+772,Tokelau,Country/Area,false,1990,295,153,142
+772,Tokelau,Country/Area,false,1995,352,182,170
+772,Tokelau,Country/Area,false,2000,441,227,214
+772,Tokelau,Country/Area,false,2005,576,297,279
+772,Tokelau,Country/Area,false,2010,703,377,326
+772,Tokelau,Country/Area,false,2015,779,409,370
+772,Tokelau,Country/Area,false,2020,714,376,338
+772,Tokelau,Country/Area,false,2024,688,365,323
+776,Tonga,Country/Area,false,1990,19954,9752,10202
+776,Tonga,Country/Area,false,1995,23967,11728,12239
+776,Tonga,Country/Area,false,2000,28245,14131,14114
+776,Tonga,Country/Area,false,2005,31622,15943,15679
+776,Tonga,Country/Area,false,2010,34619,17587,17032
+776,Tonga,Country/Area,false,2015,40233,20928,19305
+776,Tonga,Country/Area,false,2020,47094,25239,21855
+776,Tonga,Country/Area,false,2024,53237,28839,24398
+798,Tuvalu,Country/Area,false,1990,1265,694,571
+798,Tuvalu,Country/Area,false,1995,1283,692,591
+798,Tuvalu,Country/Area,false,2000,1334,719,615
+798,Tuvalu,Country/Area,false,2005,1300,709,591
+798,Tuvalu,Country/Area,false,2010,1035,556,479
+798,Tuvalu,Country/Area,false,2015,1094,607,487
+798,Tuvalu,Country/Area,false,2020,1164,643,521
+798,Tuvalu,Country/Area,false,2024,1239,687,552
+876,Wallis and Futuna Islands,Country/Area,false,1990,6650,3770,2880
+876,Wallis and Futuna Islands,Country/Area,false,1995,7067,3792,3275
+876,Wallis and Futuna Islands,Country/Area,false,2000,7532,3839,3693
+876,Wallis and Futuna Islands,Country/Area,false,2005,7617,3807,3810
+876,Wallis and Futuna Islands,Country/Area,false,2010,7724,3789,3935
+876,Wallis and Futuna Islands,Country/Area,false,2015,11527,5545,5982
+876,Wallis and Futuna Islands,Country/Area,false,2020,12231,5857,6374
+876,Wallis and Futuna Islands,Country/Area,false,2024,12822,6135,6687
+2003,Other,Other,false,1990,13071655,6358797,6712858
+2003,Other,Other,false,1995,13620729,6804593,6816136
+2003,Other,Other,false,2000,15791370,7604482,8186888
+2003,Other,Other,false,2005,17653518,8448211,9205307
+2003,Other,Other,false,2010,19030115,9048102,9982013
+2003,Other,Other,false,2015,21662145,10642243,11019902
+2003,Other,Other,false,2020,22553863,10696337,11857526
+2003,Other,Other,false,2024,22065614,11111121,10954493

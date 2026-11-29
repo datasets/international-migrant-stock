@@ -1,0 +1,48 @@
+{
+  "retrieved": "2026-11-29",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "undesa_pd_2024_ims_stock_by_sex_and_destination.xlsx",
+      "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_and_destination.xlsx",
+      "bytes": 541936,
+      "sha256": "894fe0637f649e9eb2555915e7f5d6e9818a913b7653c8d7b5e3803fc236ce82",
+      "lastModified": "Fri, 07 Feb 2025 19:37:22 GMT"
+    },
+    {
+      "name": "undesa_pd_2024_ims_stock_by_sex_and_origin.xlsx",
+      "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_and_origin.xlsx",
+      "bytes": 231809,
+      "sha256": "67a6683e3993805da8df1c014d24e5b824e657877559e4f674e14fc10362b94c",
+      "lastModified": "Fri, 07 Feb 2025 19:38:03 GMT"
+    },
+    {
+      "name": "undesa_pd_2024_ims_stock_by_sex_destination_and_origin.xlsx",
+      "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_ims_stock_by_sex_destination_and_origin.xlsx",
+      "bytes": 6005287,
+      "sha256": "0e10179d05186041a65cf5c6200943b2231701f9c1fd33cbbe21d23b8ea47316",
+      "lastModified": "Mon, 27 Jan 2025 18:04:03 GMT"
+    },
+    {
+      "name": "undesa_pd_2025_intlmigstock_2024_key_facts_and_figures_advance-unedited.pdf",
+      "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_intlmigstock_2024_key_facts_and_figures_advance-unedited.pdf",
+      "bytes": 1844233,
+      "sha256": "64602d441b549f3bbe24b9f3ea8d9a623969d0a68cdd9fad573285bd94cf95a1",
+      "lastModified": "Tue, 28 Jan 2025 21:00:47 GMT"
+    },
+    {
+      "name": "international-migrant-stock.html",
+      "url": "https://www.un.org/development/desa/pd/content/international-migrant-stock",
+      "bytes": 42605,
+      "sha256": "4bd4edbfdff68d62d911ecd516c738a38551f88d42ab1b2a810c61649d4f57cc",
+      "lastModified": "Sun, 29 Nov 2026 07:38:13 GMT"
+    },
+    {
+      "name": "un-terms-of-use.html",
+      "url": "https://www.un.org/en/about-us/terms-of-use",
+      "bytes": 93843,
+      "sha256": "3bcff6607116ede5acfe9725de99c1131b4f45d4fc0ff15b8816fa0e45eda3fc",
+      "lastModified": "Sun, 29 Nov 2026 08:22:49 GMT"
+    }
+  ]
+}
