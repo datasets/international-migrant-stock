@@ -107,6 +107,7 @@ const t3ByIndex = new Map(t3.rows.map((r) => [r[0], r]));
 const LOC = new Map(); // code -> { name, type }
 const byDest = [];
 const noData = [];
+const noDataCodes = new Set();
 for (const r of t1.rows) {
   const [idx, rawName, coverage, dataType, code] = r;
   const name = cleanName(code, rawName);
@@ -120,7 +121,7 @@ for (const r of t1.rows) {
   const note = coverage === "" ? "" : NOTES.get(coverage);
   check(coverage === "" || note, `missing note ${coverage}`);
   const vals = r.slice(5, 29);
-  if (vals.every((v) => v === "")) { noData.push(name); continue; }
+  if (vals.every((v) => v === "")) { noData.push(name); noDataCodes.add(code); continue; }
   YEARS.forEach((year, i) => {
     const total = num(r[5 + i]), male = num(r[13 + i]), female = num(r[21 + i]);
     const popK = num(p[4 + i]);
@@ -165,6 +166,7 @@ const od = [];
 const odEmpty = [];
 for (const r of d1.rows) {
   const dc = r[4], oc = r[6];
+  if (noDataCodes.has(dc) || noDataCodes.has(oc)) continue; // places with no estimates are left out of every table
   const dt = locType(dc), ot = locType(oc);
   check(LOC.has(dc) && LOC.has(oc), `OD unknown code ${dc} or ${oc}`);
   YEARS.forEach((year, i) => {

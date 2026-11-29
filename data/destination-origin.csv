@@ -180439,14 +180439,6 @@ year,destination_code,destination,destination_is_aggregate,origin_code,origin,or
 2015,630,Puerto Rico,false,2003,Other,false,21424,10058,11366
 2020,630,Puerto Rico,false,2003,Other,false,9234,4330,4904
 2024,630,Puerto Rico,false,2003,Other,false,8344,3912,4432
-1990,652,Saint Barthélemy,false,900,World,true,0,0,0
-1995,652,Saint Barthélemy,false,900,World,true,0,0,0
-2000,652,Saint Barthélemy,false,900,World,true,0,0,0
-2005,652,Saint Barthélemy,false,900,World,true,0,0,0
-2010,652,Saint Barthélemy,false,900,World,true,0,0,0
-2015,652,Saint Barthélemy,false,900,World,true,0,0,0
-2020,652,Saint Barthélemy,false,900,World,true,0,0,0
-2024,652,Saint Barthélemy,false,900,World,true,0,0,0
 1990,659,Saint Kitts and Nevis,false,900,World,true,3210,1642,1568
 1995,659,Saint Kitts and Nevis,false,900,World,true,4248,2196,2052
 2000,659,Saint Kitts and Nevis,false,900,World,true,5871,3068,2803
@@ -181511,14 +181503,6 @@ year,destination_code,destination,destination_is_aggregate,origin_code,origin,or
 2015,662,Saint Lucia,false,2003,Other,false,602,307,295
 2020,662,Saint Lucia,false,2003,Other,false,622,282,340
 2024,662,Saint Lucia,false,2003,Other,false,603,273,330
-1990,663,Saint Martin (French part),false,900,World,true,0,0,0
-1995,663,Saint Martin (French part),false,900,World,true,0,0,0
-2000,663,Saint Martin (French part),false,900,World,true,0,0,0
-2005,663,Saint Martin (French part),false,900,World,true,0,0,0
-2010,663,Saint Martin (French part),false,900,World,true,0,0,0
-2015,663,Saint Martin (French part),false,900,World,true,0,0,0
-2020,663,Saint Martin (French part),false,900,World,true,0,0,0
-2024,663,Saint Martin (French part),false,900,World,true,0,0,0
 1990,670,Saint Vincent and the Grenadines,false,900,World,true,3970,1928,2042
 1995,670,Saint Vincent and the Grenadines,false,900,World,true,4135,2011,2124
 2000,670,Saint Vincent and the Grenadines,false,900,World,true,4307,2099,2208
