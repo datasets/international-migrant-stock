@@ -1,3 +1,7 @@
+UN estimates of international migrant populations by destination, origin and sex at eight dates from 1990 to 2024. From UN DESA International Migrant Stock 2024. Counts people living abroad, not annual migration flows; some countries use citizenship.
+
+## Coverage and sources
+
 How many international migrants live in each country, and where they were born: the United Nations' estimates of the international migrant stock at mid-year in 1990, 1995, 2000, 2005, 2010, 2015, 2020 and 2024, by sex, for 233 countries and areas, the world and UN regional, development and income groupings. The source is International Migrant Stock 2024 from the UN Department of Economic and Social Affairs (UN DESA), Population Division, the UN's official series and its latest edition. An international migrant here is someone living in a country other than the one they were born in or, for countries that only count citizenship, someone who is not a citizen; refugees and asylum seekers can be included through the underlying data or separate additions, with coverage exceptions recorded in `un_note`.
 
 ## What stands out
